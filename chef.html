@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet"
+href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar" id="sidebar">
+
+<div class="logo">
+
+<a href="admin.html">
+
+<img src="Stackly-logo-Blue.webp"
+alt="Logo">
+
+</a>
+
+</div>
+
+<!--=========================================
+SIDEBAR CLOSE BUTTON
+==========================================-->
+
+<button
+class="close-sidebar"
+id="closeSidebar">
+
+    <i class="fa-solid fa-xmark"></i>
+
+</button>
+
+<ul class="menu">
+
+<li>
+
+<a href="admin.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reservations.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<span>Reservations</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="orders.html">
+
+<i class="fa-solid fa-bowl-food"></i>
+
+<span>Orders</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-customer.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Customers</span>
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="chef.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<span>Chefs</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="main">
+
+<!--=========================================
+TOPBAR
+==========================================-->
+
+<header class="topbar">
+
+<div class="left-top">
+
+<button id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<h2>
+
+Restaurant Admin Dashboard
+
+</h2>
+
+</div>
+
+<div class="right-top">
+
+<i class="fa-solid fa-envelope"></i>
+
+<span id="adminEmail">
+
+admin@gmail.com
+
+</span>
+
+</div>
+
+</header>
+
+<!--=========================================
+CHEF MANAGEMENT SECTION
+==========================================-->
+
+<section class="chef-management">
+
+    <!-- PAGE HEADER -->
+
+    <div class="chef-header">
+
+        <div>
+
+            <h1>Chef Management</h1>
+
+            <p>
+                Manage chefs, specialties, schedules and restaurant kitchen staff.
+            </p>
+
+        </div>
+
+        <a href="404-admin.html" class="add-chef-btn">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Add Chef
+
+        </a>
+
+    </div>
+
+
+
+    <!--=========================================
+    CHEF SUMMARY
+    ==========================================-->
+
+    <div class="chef-summary-grid">
+
+        <div class="chef-summary-card">
+
+            <i class="fa-solid fa-user-tie"></i>
+
+            <h2>18</h2>
+
+            <p>Total Chefs</p>
+
+        </div>
+
+        <div class="chef-summary-card">
+
+            <i class="fa-solid fa-award"></i>
+
+            <h2>10</h2>
+
+            <p>Senior Chefs</p>
+
+        </div>
+
+        <div class="chef-summary-card">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <h2>5</h2>
+
+            <p>On Leave</p>
+
+        </div>
+
+        <div class="chef-summary-card">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            <h2>3</h2>
+
+            <p>New Joiners</p>
+
+        </div>
+
+    </div>
+
+
+
+    <!--=========================================
+    CHEF TABLE
+    ==========================================-->
+
+    <div class="chef-table-card">
+
+        <div class="chef-table-title">
+
+            <h2>Chef List</h2>
+
+        </div>
+
+        <div class="chef-table-scroll">
+
+            <table class="chef-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Chef</th>
+
+                        <th>Phone</th>
+
+                        <th>Speciality</th>
+
+                        <th>Experience</th>
+
+                        <th>Shift</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+
+                            <div class="chef-profile">
+
+                                <img src="chef1.webp" alt="Chef">
+
+                                <span>Chef Arun</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>9876543210</td>
+
+                        <td>South Indian</td>
+
+                        <td>10 Years</td>
+
+                        <td>Morning</td>
+
+                        <td>
+
+                            <span class="chef-active">
+                                Active
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button class="chef-view">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </button>
+
+                            <button class="chef-delete">
+
+                                <i class="fa-solid fa-trash"></i>
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>
+
+                            <div class="chef-profile">
+
+                                <img src="chef2.webp" alt="Chef">
+
+                                <span>Chef Priya</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>8765432109</td>
+
+                        <td>Desserts</td>
+
+                        <td>8 Years</td>
+
+                        <td>Evening</td>
+
+                        <td>
+
+                            <span class="chef-active">
+                                Active
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button class="chef-view">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </button>
+
+                            <button class="chef-delete">
+
+                                <i class="fa-solid fa-trash"></i>
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>
+
+                            <div class="chef-profile">
+
+                                <img src="chef3.webp" alt="Chef">
+
+                                <span>Chef Rahul</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>9988776655</td>
+
+                        <td>Chinese</td>
+
+                        <td>6 Years</td>
+
+                        <td>Night</td>
+
+                        <td>
+
+                            <span class="chef-leave">
+                                On Leave
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button class="chef-view">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </button>
+
+                            <button class="chef-delete">
+
+                                <i class="fa-solid fa-trash"></i>
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+
+    <!--=========================================
+    TOP CHEFS
+    ==========================================-->
+
+    <div class="top-chef-section">
+
+        <h2>Top Performing Chefs</h2>
+
+        <div class="top-chef-grid">
+
+            <div class="top-chef-card">
+
+                <img src="chef1.webp" alt="Chef">
+
+                <h3>Chef Arun</h3>
+
+                <p>South Indian Specialist</p>
+
+                <span>★★★★★</span>
+
+            </div>
+
+            <div class="top-chef-card">
+
+                <img src="chef2.webp" alt="Chef">
+
+                <h3>Chef Priya</h3>
+
+                <p>Dessert Expert</p>
+
+                <span>★★★★★</span>
+
+            </div>
+
+            <div class="top-chef-card">
+
+                <img src="chef3.webp" alt="Chef">
+
+                <h3>Chef Rahul</h3>
+
+                <p>Chinese Cuisine</p>
+
+                <span>★★★★☆</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!--=========================================
+    RECENT ACTIVITIES
+    ==========================================-->
+
+    <div class="chef-activity-section">
+
+        <h2>Recent Activities</h2>
+
+        <div class="chef-activity-list">
+
+            <div class="chef-activity-item">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <div>
+
+                    <h4>Chef Arun completed 120 orders today</h4>
+
+                    <p>30 Minutes Ago</p>
+
+                </div>
+
+            </div>
+
+            <div class="chef-activity-item">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <div>
+
+                    <h4>Chef Priya introduced a new dessert menu</h4>
+
+                    <p>2 Hours Ago</p>
+
+                </div>
+
+            </div>
+
+            <div class="chef-activity-item">
+
+                <i class="fa-solid fa-calendar"></i>
+
+                <div>
+
+                    <h4>Chef Rahul applied for one-day leave</h4>
+
+                    <p>Today</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+<script src="admin.js"></script>
+
+</body>
+</html>

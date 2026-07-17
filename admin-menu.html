@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet"
+href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar" id="sidebar">
+
+<div class="logo">
+
+<a href="admin.html">
+
+<img src="Stackly-logo-Blue.webp"
+alt="Logo">
+
+</a>
+
+</div>
+
+<!--=========================================
+SIDEBAR CLOSE BUTTON
+==========================================-->
+
+<button
+class="close-sidebar"
+id="closeSidebar">
+
+    <i class="fa-solid fa-xmark"></i>
+
+</button>
+
+<ul class="menu">
+
+<li>
+
+<a href="admin.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="admin-menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reservations.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<span>Reservations</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="orders.html">
+
+<i class="fa-solid fa-bowl-food"></i>
+
+<span>Orders</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-customer.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Customers</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="chef.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<span>Chefs</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="main">
+
+<!--=========================================
+TOPBAR
+==========================================-->
+
+<header class="topbar">
+
+<div class="left-top">
+
+<button id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<h2>
+
+Restaurant Admin Dashboard
+
+</h2>
+
+</div>
+
+<div class="right-top">
+
+<i class="fa-solid fa-envelope"></i>
+
+<span id="adminEmail">
+
+admin@gmail.com
+
+</span>
+
+</div>
+
+</header>
+
+<!--=========================================
+MENU MANAGEMENT SECTION
+==========================================-->
+
+<section class="menu-dashboard">
+
+
+<!-- PAGE HEADER -->
+
+<div class="page-header">
+
+
+<div>
+
+<h1>
+
+Restaurant Menu
+
+</h1>
+
+<p>
+
+Manage dishes, categories, prices and availability
+
+</p>
+
+</div>
+
+
+<a href="404-admin.html"><button class="add-menu-btn">
+
+<i class="fa-solid fa-plus"></i>
+
+Add New Dish
+
+</button></a>
+
+
+</div>
+
+<!--=========================================
+MENU CARDS
+==========================================-->
+
+
+<div class="food-grid">
+
+
+
+<!-- CARD 1 -->
+
+
+<div class="food-card">
+
+
+<img src="biriyani.webp"
+alt="Biryani">
+
+
+<div class="food-content">
+
+
+<h3>
+Chicken Biryani
+</h3>
+
+
+<span class="category">
+Main Course
+</span>
+
+
+<p>
+
+Traditional spicy chicken biryani with premium rice.
+
+</p>
+
+
+<div class="food-bottom">
+
+
+<h4>
+₹350
+</h4>
+
+
+<span class="available">
+Available
+</span>
+
+
+</div>
+
+
+<div class="food-actions">
+
+
+<button class="edit">
+
+<i class="fa-solid fa-pen"></i>
+
+Edit
+
+</button>
+
+
+<button class="delete">
+
+<i class="fa-solid fa-trash"></i>
+
+Delete
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- CARD 2 -->
+
+
+<div class="food-card">
+
+
+<img src="blog4.webp"
+alt="Pizza">
+
+
+<div class="food-content">
+
+
+<h3>
+Italian Pizza
+</h3>
+
+
+<span class="category">
+Fast Food
+</span>
+
+
+<p>
+
+Fresh cheese pizza with Italian herbs.
+
+</p>
+
+
+<div class="food-bottom">
+
+
+<h4>
+₹450
+</h4>
+
+
+<span class="available">
+Available
+</span>
+
+
+</div>
+
+
+<div class="food-actions">
+
+
+<button class="edit">
+
+<i class="fa-solid fa-pen"></i>
+
+Edit
+
+</button>
+
+
+<button class="delete">
+
+<i class="fa-solid fa-trash"></i>
+
+Delete
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- CARD 3 -->
+
+
+<div class="food-card">
+
+
+<img src="burger.webp"
+alt="Burger">
+
+
+<div class="food-content">
+
+
+<h3>
+Cheese Burger
+</h3>
+
+
+<span class="category">
+Fast Food
+</span>
+
+
+<p>
+
+Loaded burger with cheese and fresh vegetables.
+
+</p>
+
+
+<div class="food-bottom">
+
+
+<h4>
+₹280
+</h4>
+
+
+<span class="out">
+Out Stock
+</span>
+
+
+</div>
+
+
+<div class="food-actions">
+
+
+<button class="edit">
+
+<i class="fa-solid fa-pen"></i>
+
+Edit
+
+</button>
+
+
+<button class="delete">
+
+<i class="fa-solid fa-trash"></i>
+
+Delete
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- CARD 4 -->
+
+
+<div class="food-card">
+
+
+<img src="dessert.webp"
+alt="Dessert">
+
+
+<div class="food-content">
+
+
+<h3>
+Chocolate Dessert
+</h3>
+
+
+<span class="category">
+Dessert
+</span>
+
+
+<p>
+
+Premium chocolate dessert with cream.
+
+</p>
+
+
+<div class="food-bottom">
+
+
+<h4>
+₹220
+</h4>
+
+
+<span class="available">
+Available
+</span>
+
+
+</div>
+
+
+<div class="food-actions">
+
+
+<button class="edit">
+
+<i class="fa-solid fa-pen"></i>
+
+Edit
+
+</button>
+
+
+<button class="delete">
+
+<i class="fa-solid fa-trash"></i>
+
+Delete
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+</div>
+<script src="admin.js"></script>
+
+</body>
+</html>

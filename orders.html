@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet"
+href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar" id="sidebar">
+
+<div class="logo">
+
+<a href="admin.html">
+
+<img src="Stackly-logo-Blue.webp"
+alt="Logo">
+
+</a>
+
+</div>
+
+<!--=========================================
+SIDEBAR CLOSE BUTTON
+==========================================-->
+
+<button
+class="close-sidebar"
+id="closeSidebar">
+
+    <i class="fa-solid fa-xmark"></i>
+
+</button>
+
+<ul class="menu">
+
+<li>
+
+<a href="admin.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reservations.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<span>Reservations</span>
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="orders.html">
+
+<i class="fa-solid fa-bowl-food"></i>
+
+<span>Orders</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-customer.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Customers</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="chef.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<span>Chefs</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="main">
+
+<!--=========================================
+TOPBAR
+==========================================-->
+
+<header class="topbar">
+
+<div class="left-top">
+
+<button id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<h2>
+
+Restaurant Admin Dashboard
+
+</h2>
+
+</div>
+
+<div class="right-top">
+
+<i class="fa-solid fa-envelope"></i>
+
+<span id="adminEmail">
+
+admin@gmail.com
+
+</span>
+
+</div>
+
+</header>
+
+<!--=========================================
+ORDER MANAGEMENT SECTION
+==========================================-->
+
+<section class="order-management">
+
+
+<!-- PAGE HEADER -->
+
+<div class="order-header">
+
+
+<div>
+
+<h1>
+Order Management
+</h1>
+
+<p>
+Track customer orders, payment status and delivery progress.
+</p>
+
+</div>
+
+
+<a href="404-admin.html" class="add-order-btn">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Order
+
+</a>
+
+
+</div>
+
+ 
+<!--=========================================
+ORDER TABLE
+==========================================-->
+
+
+<div class="order-table-card">
+
+
+<div class="order-title">
+
+<h2>
+Recent Customer Orders
+</h2>
+
+
+</div>
+
+
+
+
+<div class="order-table-scroll">
+
+
+<table class="order-table">
+
+
+<thead>
+
+
+<tr>
+
+<th>
+Order ID
+</th>
+
+
+<th>
+Customer
+</th>
+
+
+<th>
+Food Items
+</th>
+
+
+<th>
+Amount
+</th>
+
+
+<th>
+Payment
+</th>
+
+
+<th>
+Status
+</th>
+
+
+<th>
+Action
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+<tbody>
+
+
+<tr>
+
+
+<td>
+#ORD101
+</td>
+
+
+<td>
+
+<div class="order-customer">
+
+<i class="fa-solid fa-user"></i>
+
+<span>
+Arun Kumar
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+Chicken Biryani + Juice
+</td>
+
+
+<td>
+₹450
+</td>
+
+
+<td>
+
+<span class="paid">
+Paid
+</span>
+
+</td>
+
+
+<td>
+
+<span class="order-completed">
+Completed
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="order-view">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+
+<button class="order-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<td>
+#ORD102
+</td>
+
+
+<td>
+
+<div class="order-customer">
+
+<i class="fa-solid fa-user"></i>
+
+<span>
+Priya
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+Paneer Tikka + Naan
+</td>
+
+
+<td>
+₹380
+</td>
+
+
+<td>
+
+<span class="pending-payment">
+Pending
+</span>
+
+</td>
+
+
+<td>
+
+<span class="order-pending">
+Pending
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="order-view">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+
+<button class="order-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+
+<tr>
+
+
+<td>
+#ORD103
+</td>
+
+
+<td>
+
+<div class="order-customer">
+
+<i class="fa-solid fa-user"></i>
+
+<span>
+Rahul
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+Veg Meals
+</td>
+
+
+<td>
+₹250
+</td>
+
+
+<td>
+
+<span class="paid">
+Paid
+</span>
+
+</td>
+
+
+<td>
+
+<span class="order-cooking">
+Cooking
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="order-view">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+
+<button class="order-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+
+</td>
+
+
+</tr>
+
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!--=========================================
+DELIVERY STATUS
+==========================================-->
+
+
+<div class="delivery-section">
+
+
+<h2>
+Delivery Tracking
+</h2>
+
+
+
+<div class="delivery-grid">
+
+
+<div class="delivery-card">
+
+
+<i class="fa-solid fa-box"></i>
+
+
+<div>
+
+<h3>
+15
+</h3>
+
+<p>
+Preparing
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="delivery-card">
+
+
+<i class="fa-solid fa-motorcycle"></i>
+
+
+<div>
+
+<h3>
+10
+</h3>
+
+<p>
+Out For Delivery
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="delivery-card">
+
+
+<i class="fa-solid fa-location-dot"></i>
+
+
+<div>
+
+<h3>
+25
+</h3>
+
+<p>
+Delivered Today
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+</div>
+<script src="admin.js"></script>
+
+</body>
+</html>

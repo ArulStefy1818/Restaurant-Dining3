@@ -1,0 +1,3544 @@
+/*=========================================
+GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*=========================================
+ROOT
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#f7f8fc;
+    color:#222;
+    overflow-x:hidden;
+}
+
+/*=========================================
+SIDEBAR
+=========================================*/
+
+.customer-sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:270px;
+    height:100%;
+    background:#1d1d1d;
+    padding:30px 20px;
+    z-index:1000;
+    transition:.4s;
+}
+
+.customer-logo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.customer-logo img{
+    width:170px;
+    transition:.4s;
+    filter:
+    brightness(0)
+    saturate(100%)
+    invert(77%)
+    sepia(42%)
+    saturate(700%)
+    hue-rotate(5deg)
+    brightness(105%)
+    contrast(95%);
+}
+
+.customer-logo img:hover{
+    transform:scale(1.08);
+    filter:
+    brightness(0)
+    saturate(100%)
+    invert(77%)
+    sepia(42%)
+    saturate(700%)
+    hue-rotate(5deg)
+    brightness(110%)
+    contrast(100%)
+    drop-shadow(0 0 18px rgba(212,175,55,.7));
+}
+
+.sidebar-close{
+    display:none;
+    position:absolute;
+    right:20px;
+    top:18px;
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:50%;
+    background:#b89042;
+    color:#fff;
+    cursor:pointer;
+    font-size:18px;
+    transition:.4s;
+}
+
+.sidebar-close:hover{
+    transform:rotate(180deg);
+}
+
+.customer-menu{
+    list-style:none;
+}
+
+.customer-menu li{
+    margin-bottom:12px;
+}
+
+.customer-menu li a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    color:#ddd;
+    text-decoration:none;
+    padding:15px 18px;
+    border-radius:12px;
+    transition:.35s;
+}
+
+.customer-menu li i{
+    width:22px;
+    text-align:center;
+    font-size:18px;
+}
+
+.customer-menu li:hover a{
+    background:#b89042;
+    color:#fff;
+    transform:translateX(10px);
+}
+
+.customer-menu li.active a{
+    background:#b89042;
+    color:#fff;
+}
+
+/*=========================================
+MAIN
+=========================================*/
+
+.customer-main{
+    margin-left:270px;
+    padding:35px;
+}
+
+/*=========================================
+TOPBAR
+=========================================*/
+
+.customer-topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fff;
+    padding:18px 30px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    animation:fadeDown .8s ease;
+}
+
+.topbar-left{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.topbar-left button{
+    width:48px;
+    height:48px;
+    border:none;
+    border-radius:12px;
+    background:#b89042;
+    color:#fff;
+    cursor:pointer;
+    display:none;
+    transition:.4s;
+}
+
+.topbar-left button:hover{
+    transform:rotate(90deg);
+}
+
+.topbar-left h2{
+    font-size:28px;
+}
+
+.topbar-right{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background:#faf6ee;
+    padding:12px 20px;
+    border-radius:40px;
+    transition:.4s;
+}
+
+.topbar-right:hover{
+    transform:translateY(-4px);
+}
+
+.topbar-right i{
+    color:#b89042;
+}
+
+#customerEmail{
+    font-weight:600;
+}
+
+/*=========================================
+WELCOME SECTION
+=========================================*/
+
+.customer-welcome{
+    margin-top:40px;
+    background:#fff;
+    border-radius:25px;
+    padding:50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+    animation:fadeUp .8s ease;
+}
+
+.welcome-content{
+    flex:1;
+}
+
+.welcome-content h1{
+    font-size:45px;
+    color:#222;
+    margin-bottom:20px;
+}
+
+.welcome-content p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.explore-menu-btn{
+    display:inline-block;
+    padding:15px 40px;
+    background:#b89042;
+    color:#fff;
+    text-decoration:none;
+    border-radius:40px;
+    transition:.4s;
+    font-weight:600;
+}
+
+.explore-menu-btn:hover{
+    background:#222;
+    transform:translateY(-6px);
+    box-shadow:0 15px 30px rgba(184,144,66,.4);
+}
+
+.welcome-image{
+    flex:1;
+    text-align:center;
+}
+
+.welcome-image img{
+    width:100%;
+    max-width:480px;
+    animation:floating 4s infinite ease-in-out;
+    transition:.4s;
+}
+
+.welcome-image img:hover{
+    transform:scale(1.05);
+}
+
+/*=========================================
+OVERLAY
+=========================================*/
+
+.sidebar-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.5);
+    visibility:hidden;
+    opacity:0;
+    transition:.4s;
+    z-index:999;
+}
+
+.sidebar-overlay.show{
+    visibility:visible;
+    opacity:1;
+}
+
+/*=========================================
+ANIMATIONS
+=========================================*/
+
+@keyframes fadeDown{
+
+from{
+opacity:0;
+transform:translateY(-50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(60px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes floating{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-18px);
+}
+
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.customer-sidebar{
+    left:-280px;
+}
+
+.customer-sidebar.show{
+    left:0;
+}
+
+.sidebar-close{
+    display:block;
+}
+
+.customer-main{
+    margin-left:0;
+    padding:25px;
+}
+
+.topbar-left button{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.customer-welcome{
+    flex-direction:column;
+    text-align:center;
+}
+
+.welcome-content h1{
+    font-size:36px;
+}
+
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.customer-main{
+    padding:18px;
+}
+
+.customer-topbar{
+    padding:16px;
+}
+
+.topbar-left h2{
+    font-size:20px;
+}
+
+.topbar-right{
+    padding:10px 14px;
+    font-size:13px;
+}
+
+.customer-welcome{
+    padding:30px 20px;
+}
+
+.welcome-content h1{
+    font-size:30px;
+}
+
+.welcome-content p{
+    font-size:14px;
+}
+
+.explore-menu-btn{
+    width:100%;
+    text-align:center;
+}
+
+.welcome-image img{
+    max-width:320px;
+}
+
+}
+
+/*=========================================
+SMALL MOBILE
+=========================================*/
+
+/*=========================================
+SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+.customer-topbar{
+
+    align-items:flex-start;
+
+}
+
+.topbar-right{
+
+    display:flex;
+    align-items:flex-start;
+    gap:8px;
+
+    max-width:160px;
+
+    padding:8px 12px;
+
+    border-radius:15px;
+
+}
+
+.topbar-right i{
+
+    font-size:14px;
+    margin-top:3px;
+
+}
+
+.topbar-right span{
+
+    display:block;
+
+    font-size:11px;
+
+    line-height:1.4;
+
+    white-space:normal;
+
+    word-break:break-word;
+
+    overflow-wrap:anywhere;
+
+    max-width:120px;
+
+}
+
+.welcome-content h1{
+
+    font-size:26px;
+
+}
+
+.customer-logo img{
+
+    width:140px;
+
+}
+
+.customer-menu li a{
+
+    padding:14px;
+
+    font-size:14px;
+
+}
+
+}
+
+/*=========================================
+CUSTOMER WELCOME
+=========================================*/
+
+.customer-welcome{
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+
+    padding:55px;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+
+    animation:fadeUp .8s ease;
+
+}
+
+.welcome-content{
+
+    flex:1;
+
+}
+
+.welcome-content h1{
+
+    font-size:48px;
+
+    color:#222;
+
+    margin-bottom:20px;
+
+    animation:slideLeft .8s ease;
+
+}
+
+.welcome-content p{
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.explore-menu-btn{
+
+    display:inline-block;
+
+    padding:15px 40px;
+
+    border-radius:40px;
+
+    background:#b89042;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.explore-menu-btn:hover{
+
+    background:#222;
+
+    transform:translateY(-6px);
+
+    box-shadow:0 15px 30px rgba(184,144,66,.35);
+
+}
+
+.welcome-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.welcome-image img{
+
+    width:100%;
+
+    max-width:500px;
+
+    transition:.5s;
+
+    animation:floating 5s infinite ease-in-out;
+
+}
+
+.welcome-image img:hover{
+
+    transform:scale(1.05) rotate(2deg);
+
+}
+
+/*=========================================
+SECTION TITLE
+=========================================*/
+
+.section-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+.section-title h2{
+
+    font-size:30px;
+
+}
+
+.section-title a{
+
+    color:#b89042;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.section-title a:hover{
+
+    color:#222;
+
+}
+
+/*=========================================
+FEATURED MENU
+=========================================*/
+
+.featured-menu{
+
+    margin-top:45px;
+
+}
+
+.featured-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.food-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.45s;
+
+    animation:fadeUp .8s ease;
+
+}
+
+.food-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 50px rgba(0,0,0,.15);
+
+}
+
+.food-card img{
+
+    width:100%;
+
+    height:230px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.food-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.food-card h3{
+
+    margin:18px 0 10px;
+
+}
+
+.food-card p{
+
+    color:#777;
+
+    padding:0 18px;
+
+    line-height:1.7;
+
+}
+
+.food-card span{
+
+    display:block;
+
+    margin:18px 0;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#b89042;
+
+}
+
+.food-btn{
+
+    display:inline-block;
+
+    margin-bottom:25px;
+
+    padding:12px 30px;
+
+    background:#b89042;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    transition:.4s;
+
+}
+
+.food-btn:hover{
+
+    background:#222;
+
+    transform:translateY(-5px);
+
+}
+
+/*=========================================
+RECENT ORDERS
+=========================================*/
+
+.recent-orders{
+
+    margin-top:45px;
+
+}
+
+.order-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.order-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    background:#fff;
+
+    padding:22px;
+
+    border-radius:18px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    animation:fadeUp .8s ease;
+
+}
+
+.order-item:hover{
+
+    transform:translateX(10px);
+
+    background:#fff8ee;
+
+}
+
+.order-item i{
+
+    width:65px;
+
+    height:65px;
+
+    background:#fff1d6;
+
+    color:#b89042;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    transition:.4s;
+
+}
+
+.order-item:hover i{
+
+    transform:rotate(360deg);
+
+}
+
+.order-item div{
+
+    flex:1;
+
+}
+
+.order-item h3{
+
+    margin-bottom:6px;
+
+}
+
+.order-item p{
+
+    color:#777;
+
+}
+
+.order-item span{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#b89042;
+
+}
+
+/*=========================================
+RESERVATION CARD
+=========================================*/
+
+.reservation-card{
+
+    margin-top:45px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:40px;
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:22px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.reservation-info{
+
+    flex:1;
+
+}
+
+.reservation-info h2{
+
+    margin-bottom:18px;
+
+}
+
+.reservation-info p{
+
+    margin-bottom:12px;
+
+    color:#666;
+
+}
+
+.reservation-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 35px;
+
+    background:#b89042;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:35px;
+
+    transition:.4s;
+
+}
+
+.reservation-btn:hover{
+
+    background:#222;
+
+    transform:translateY(-5px);
+
+}
+
+.reservation-card img{
+
+    width:320px;
+
+    border-radius:20px;
+
+    transition:.5s;
+
+}
+
+.reservation-card img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*=========================================
+OFFERS
+=========================================*/
+
+.offers-section{
+
+    margin-top:45px;
+
+}
+
+.offers-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.offer-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.45s;
+
+}
+
+.offer-card:hover{
+
+    background:#b89042;
+
+    color:#fff;
+
+    transform:translateY(-12px);
+
+}
+
+.offer-card i{
+
+    font-size:42px;
+
+    margin-bottom:18px;
+
+    color:#b89042;
+
+    transition:.4s;
+
+}
+
+.offer-card:hover i{
+
+    color:#fff;
+
+    transform:scale(1.2) rotate(15deg);
+
+}
+
+.offer-card h3{
+
+    margin-bottom:10px;
+
+}
+
+/*=========================================
+REVIEW
+=========================================*/
+
+.review-section{
+
+    margin-top:45px;
+
+}
+
+.review-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.review-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stars{
+
+    color:#fbbf24;
+
+    font-size:24px;
+
+    margin-bottom:15px;
+
+}
+
+/*=========================================
+ACCOUNT
+=========================================*/
+
+.account-summary{
+
+    margin:45px 0;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.account-card{
+
+    background:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.account-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.account-card i{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    background:#fff1d6;
+
+    color:#b89042;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+}
+
+.account-card div{
+
+    flex:1;
+
+}
+
+.account-card a{
+
+    color:#b89042;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    padding:10px 18px;
+
+    border:2px solid #b89042;
+
+    border-radius:30px;
+
+    transition:.4s ease;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Hover Effect */
+
+.account-card a:hover{
+
+    background:#b89042;
+
+    color:#fff;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(184,144,66,.35);
+
+}
+
+/* Click Effect */
+
+.account-card a:active{
+
+    transform:scale(.95);
+
+}
+
+/* Animated Shine Effect */
+
+.account-card a::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.5),
+        transparent
+    );
+
+    transition:.6s;
+
+}
+
+.account-card a:hover::before{
+
+    left:120%;
+
+}
+
+/*=========================================
+ANIMATIONS
+=========================================*/
+
+@keyframes slideLeft{
+
+from{
+
+opacity:0;
+
+transform:translateX(-60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes floating{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.customer-welcome,
+.reservation-card{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.featured-grid,
+.offers-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.account-summary{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.customer-welcome{
+
+    padding:30px 20px;
+
+}
+
+.welcome-content h1{
+
+    font-size:32px;
+
+}
+
+.section-title{
+
+    flex-direction:column;
+
+    gap:15px;
+
+    text-align:center;
+
+}
+
+.featured-grid,
+.offers-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.food-card img{
+
+    height:220px;
+
+}
+
+.order-item{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.reservation-card{
+
+    padding:25px;
+
+}
+
+.reservation-card img{
+
+    width:100%;
+
+}
+
+.account-card{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+}
+
+/*=========================================
+SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+.welcome-content h1{
+
+    font-size:28px;
+
+}
+
+.food-btn,
+.explore-menu-btn,
+.reservation-btn{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+.offer-card,
+.review-card,
+.account-card{
+
+    padding:22px;
+
+}
+
+}
+
+/*=========================================
+MENU HERO
+=========================================*/
+
+.menu-hero{
+
+    margin-top:35px;
+
+    background:linear-gradient(135deg,#b89042,#d8b66c);
+
+    border-radius:25px;
+
+    padding:70px 40px;
+
+    text-align:center;
+
+    color:#fff;
+
+    animation:fadeUp .8s ease;
+
+}
+
+.menu-hero h1{
+
+    font-size:46px;
+
+    margin-bottom:15px;
+
+}
+
+.menu-hero p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+    opacity:.95;
+
+}
+
+.menu-search{
+
+    max-width:600px;
+
+    margin:auto;
+
+    display:flex;
+
+    background:#fff;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.menu-search input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    padding:18px 22px;
+
+    font-size:15px;
+
+}
+
+.menu-search button{
+
+    width:70px;
+
+    border:none;
+
+    background:#222;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.menu-search button:hover{
+
+    background:#b89042;
+
+}
+
+/*=========================================
+SECTION TITLE
+=========================================*/
+
+.section-heading,
+.food-categories h2,
+.popular-food h2,
+.drinks-section h2,
+.dessert-section h2,
+.menu-offer h2{
+
+    margin:70px 0 30px;
+
+    font-size:34px;
+
+    text-align:center;
+
+    color:#222;
+
+}
+
+/*=========================================
+CATEGORY
+=========================================*/
+
+.category-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(6,1fr);
+
+    gap:20px;
+
+}
+
+.category-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px 15px;
+
+    text-align:center;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    animation:fadeUp .8s ease;
+
+}
+
+.category-card i{
+
+    font-size:38px;
+
+    color:#b89042;
+
+    margin-bottom:15px;
+
+    transition:.4s;
+
+}
+
+.category-card:hover{
+
+    transform:translateY(-12px);
+
+    background:#b89042;
+
+}
+
+.category-card:hover h3,
+
+.category-card:hover i{
+
+    color:#fff;
+
+}
+
+.category-card:hover i{
+
+    transform:rotate(12deg) scale(1.2);
+
+}
+
+/*=========================================
+MENU GRID
+=========================================*/
+
+.menu-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.menu-card{
+
+    background:#fff;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.45s;
+
+    animation:fadeUp .9s ease;
+
+}
+
+.menu-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.menu-card img{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.menu-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.menu-content{
+
+    padding:25px;
+
+}
+
+.menu-content h3{
+
+    margin-bottom:10px;
+
+}
+
+.menu-content p{
+
+    color:#666;
+
+    line-height:1.7;
+
+    margin-bottom:20px;
+
+}
+
+.menu-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.menu-footer span{
+
+    color:#b89042;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+.menu-footer a{
+
+    padding:10px 22px;
+
+    background:#b89042;
+
+    color:#fff;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    transition:.4s;
+
+}
+
+.menu-footer a:hover{
+
+    background:#222;
+
+    transform:translateY(-4px);
+
+}
+
+/*=========================================
+POPULAR / DRINK / DESSERT
+=========================================*/
+
+.popular-grid,
+.drink-grid,
+.dessert-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.drink-grid{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+.dessert-grid{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+.popular-card,
+.drink-card,
+.dessert-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.45s;
+
+    animation:fadeUp 1s ease;
+
+}
+
+.popular-card:hover,
+.drink-card:hover,
+.dessert-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.popular-card img,
+.drink-card img,
+.dessert-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.popular-card:hover img,
+.drink-card:hover img,
+.dessert-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.popular-card h3,
+.drink-card h3,
+.dessert-card h3{
+
+    margin:18px 0 10px;
+
+}
+
+.popular-card span,
+.drink-card span,
+.dessert-card span{
+
+    display:inline-block;
+
+    margin-bottom:20px;
+
+    color:#b89042;
+
+    font-size:20px;
+
+    font-weight:700;
+
+}
+
+/*=========================================
+SPECIAL OFFER
+=========================================*/
+
+.menu-offer{
+
+    margin:70px 0;
+
+    background:linear-gradient(135deg,#222,#444);
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:70px 30px;
+
+    border-radius:25px;
+
+    animation:fadeUp 1s ease;
+
+}
+
+.menu-offer h2{
+
+    color:#b89042;
+
+    font-size:40px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+    text-shadow:0 3px 10px rgba(184,144,66,.3);
+
+    transition:.4s ease;
+
+}
+
+.menu-offer h2:hover{
+
+    color:#ffffff;
+
+    letter-spacing:1px;
+
+    transform:translateY(-3px);
+
+}
+
+.menu-offer p{
+
+    margin:20px auto 35px;
+
+    max-width:600px;
+
+    line-height:1.8;
+
+}
+
+.menu-offer a{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:#b89042;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    transition:.4s;
+
+}
+
+.menu-offer a:hover{
+
+    background:#fff;
+
+    color:#222;
+
+    transform:translateY(-5px);
+
+}
+
+/*=========================================
+ANIMATIONS
+=========================================*/
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.category-grid{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+.menu-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.popular-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.drink-grid,
+.dessert-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.menu-hero h1{
+
+    font-size:38px;
+
+}
+
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.menu-hero{
+
+    padding:50px 20px;
+
+}
+
+.menu-hero h1{
+
+    font-size:30px;
+
+}
+
+.menu-search{
+
+    flex-direction:column;
+
+    border-radius:18px;
+
+}
+
+.menu-search input{
+
+    width:100%;
+
+}
+
+.menu-search button{
+
+    width:100%;
+
+    height:55px;
+
+}
+
+.category-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.menu-grid,
+.popular-grid,
+.drink-grid,
+.dessert-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.section-heading h2,
+.food-categories h2,
+.popular-food h2,
+.drinks-section h2,
+.dessert-section h2,
+.menu-offer h2{
+
+    font-size:28px;
+
+}
+
+.menu-card img,
+.popular-card img,
+.drink-card img,
+.dessert-card img{
+
+    height:220px;
+
+}
+
+}
+
+/*=========================================
+SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+.category-grid{
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+}
+
+.menu-hero h1{
+
+    font-size:26px;
+
+}
+
+.menu-hero p{
+
+    font-size:14px;
+
+}
+
+.category-card{
+
+    padding:20px 10px;
+
+}
+
+.category-card i{
+
+    font-size:30px;
+
+}
+
+.menu-content{
+
+    padding:18px;
+
+}
+
+.menu-footer{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.menu-footer a{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+}
+
+/*=========================================
+RESERVATION HERO
+==========================================*/
+
+.reservation-hero{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+
+    background:#fff;
+    padding:60px;
+    margin-top:35px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.08);
+
+    animation:fadeUp .8s ease;
+
+}
+
+.reservation-content{
+
+    flex:1;
+
+}
+
+.reservation-content h1{
+
+    font-size:44px;
+
+    color:#222;
+
+    line-height:1.3;
+
+    margin-bottom:18px;
+
+}
+
+.reservation-content p{
+
+    color:#666;
+
+    line-height:1.9;
+
+    margin-bottom:35px;
+
+}
+
+.book-table-btn{
+
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+
+    padding:15px 35px;
+
+    background:#b89042;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    transition:.4s;
+
+    font-weight:600;
+
+}
+
+.book-table-btn:hover{
+
+    background:#222;
+
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 18px 35px rgba(184,144,66,.45);
+
+}
+
+.reservation-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.reservation-image img{
+
+    width:100%;
+
+    max-width:480px;
+
+    animation:floating 4s infinite ease-in-out;
+
+    transition:.4s;
+
+}
+
+.reservation-image img:hover{
+
+    transform:scale(1.05) rotate(-2deg);
+
+}
+
+/*=========================================
+SECTION TITLE
+==========================================*/
+
+.section-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:60px 0 25px;
+
+}
+
+.section-title h2{
+
+    font-size:32px;
+
+    color:#222;
+
+}
+
+/*=========================================
+UPCOMING RESERVATION
+==========================================*/
+
+.reservation-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:40px;
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    animation:fadeUp .9s ease;
+
+}
+
+.reservation-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 45px rgba(0,0,0,.15);
+
+}
+
+.reservation-details{
+
+    flex:1;
+
+}
+
+.reservation-details h3{
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+    color:#222;
+
+}
+
+.reservation-details p{
+
+    margin:14px 0;
+
+    color:#666;
+
+}
+
+.reservation-details i{
+
+    width:25px;
+
+    color:#b89042;
+
+}
+
+.reservation-status{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#dcfce7;
+
+    color:#16a34a;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+}
+
+.reservation-card img{
+
+    width:320px;
+
+    border-radius:18px;
+
+    transition:.4s;
+
+}
+
+.reservation-card img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*=========================================
+TABLE
+==========================================*/
+
+.reservation-history{
+
+    margin-top:60px;
+
+}
+
+.reservation-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.reservation-table th{
+
+    background:#faf7f0;
+
+    padding:18px;
+
+    color:#666;
+
+    font-size:14px;
+
+}
+
+.reservation-table td{
+
+    padding:18px;
+
+    text-align:center;
+
+    border-bottom:1px solid #eee;
+
+    transition:.35s;
+
+}
+
+.reservation-table tbody tr{
+
+    transition:.35s;
+
+}
+
+.reservation-table tbody tr:hover{
+
+    background:#fff8eb;
+
+    transform:scale(1.01);
+
+}
+
+.completed{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.cancelled{
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+/*=========================================
+TIME SLOT
+==========================================*/
+
+.time-slots{
+
+    margin-top:60px;
+
+}
+
+.time-slots h2{
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+}
+
+.slot-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(6,1fr);
+
+    gap:20px;
+
+}
+
+.slot-card{
+
+    background:#fff;
+
+    padding:22px;
+
+    text-align:center;
+
+    border-radius:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.slot-card:hover{
+
+    background:#b89042;
+
+    color:#fff;
+
+    transform:translateY(-8px);
+
+}
+
+.active-slot{
+
+    background:#b89042;
+
+    color:#fff;
+
+}
+
+/*=========================================
+POLICY
+==========================================*/
+
+.reservation-policy{
+
+    margin-top:60px;
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.08);
+
+    animation:fadeUp 1s ease;
+
+}
+
+.reservation-policy h2{
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+}
+
+.policy-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.policy-item{
+
+    display:flex;
+
+    gap:15px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    transition:.4s;
+
+}
+
+.policy-item:hover{
+
+    background:#fff8eb;
+
+    transform:translateX(10px);
+
+}
+
+.policy-item i{
+
+    color:#16a34a;
+
+    font-size:22px;
+
+    margin-top:3px;
+
+}
+
+.policy-item p{
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+/*=========================================
+ANIMATIONS
+==========================================*/
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes floating{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+/*=========================================
+TABLET
+==========================================*/
+
+@media(max-width:992px){
+
+.reservation-hero,
+.reservation-card{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.reservation-image img,
+.reservation-card img{
+
+    width:100%;
+
+    max-width:420px;
+
+}
+
+.slot-grid{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+.policy-list{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+/*=========================================
+MOBILE
+==========================================*/
+
+@media(max-width:768px){
+
+.reservation-hero{
+
+    padding:30px 20px;
+
+}
+
+.reservation-content h1{
+
+    font-size:32px;
+
+}
+
+.reservation-content p{
+
+    font-size:14px;
+
+}
+
+.book-table-btn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+.section-title h2,
+.time-slots h2,
+.reservation-policy h2{
+
+    font-size:26px;
+
+}
+
+.reservation-card{
+
+    padding:25px;
+
+}
+
+.reservation-details h3{
+
+    font-size:24px;
+
+}
+
+.reservation-table{
+
+    display:block;
+
+    overflow-x:auto;
+
+    white-space:nowrap;
+
+}
+
+.slot-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+}
+
+.policy-item{
+
+    padding:16px;
+
+}
+
+}
+
+/*=========================================
+SMALL MOBILE
+==========================================*/
+
+@media(max-width:480px){
+
+.reservation-content h1{
+
+    font-size:26px;
+
+}
+
+.slot-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.reservation-card{
+
+    padding:20px;
+
+}
+
+.reservation-policy{
+
+    padding:25px 20px;
+
+}
+
+.policy-item{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+}
+
+/*=========================================
+MY ORDERS HERO
+=========================================*/
+
+.orders-hero{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+
+    background:#fff;
+
+    padding:60px;
+
+    margin-top:35px;
+
+    border-radius:24px;
+
+    box-shadow:0 18px 45px rgba(0,0,0,.08);
+
+    animation:fadeUp .8s ease;
+
+}
+
+.orders-content{
+
+    flex:1;
+
+}
+
+.orders-content h1{
+
+    font-size:46px;
+
+    margin-bottom:20px;
+
+    color:#222;
+
+}
+
+.orders-content p{
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+
+}
+
+.order-food-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:15px 35px;
+
+    background:#b89042;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.order-food-btn:hover{
+
+    background:#222;
+
+    transform:translateY(-6px);
+
+    box-shadow:0 15px 35px rgba(184,144,66,.4);
+
+}
+
+.orders-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.orders-image img{
+
+    width:100%;
+
+    max-width:460px;
+
+    animation:floating 4s ease-in-out infinite;
+
+    transition:.5s;
+
+}
+
+.orders-image img:hover{
+
+    transform:scale(1.06);
+
+}
+
+/*=========================================
+SECTION TITLE
+=========================================*/
+
+.section-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:55px 0 30px;
+
+}
+
+.section-title h2{
+
+    font-size:32px;
+
+    color:#222;
+
+}
+
+/*=========================================
+CURRENT ORDER
+=========================================*/
+
+.current-order-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:22px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.45s;
+
+    animation:fadeUp .8s ease;
+
+}
+
+.current-order-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 22px 45px rgba(184,144,66,.25);
+
+}
+
+.current-order-card img{
+
+    width:140px;
+
+    border-radius:18px;
+
+    transition:.4s;
+
+}
+
+.current-order-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.order-info{
+
+    flex:1;
+
+}
+
+.order-info h3{
+
+    margin-bottom:10px;
+
+}
+
+.order-info p{
+
+    color:#666;
+
+    margin:6px 0;
+
+}
+
+.order-price h3{
+
+    color:#b89042;
+
+    font-size:28px;
+
+}
+
+.preparing,
+.delivery,
+.completed,
+.cancelled{
+
+    display:inline-block;
+
+    margin-top:12px;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.preparing{
+
+    background:#fff7d8;
+
+    color:#cc9900;
+
+}
+
+.delivery{
+
+    background:#e8f5ff;
+
+    color:#0a7cff;
+
+}
+
+.completed{
+
+    background:#e9f9ef;
+
+    color:#16a34a;
+
+}
+
+.cancelled{
+
+    background:#ffe8e8;
+
+    color:#dc2626;
+
+}
+
+/*=========================================
+ORDER TABLE
+=========================================*/
+
+.order-history{
+
+    margin-top:60px;
+
+}
+
+.order-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.order-table th{
+
+    background:#faf6ee;
+
+    color:#555;
+
+    padding:18px;
+
+}
+
+.order-table td{
+
+    padding:18px;
+
+    text-align:center;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.order-table tbody tr{
+
+    transition:.35s;
+
+}
+
+.order-table tbody tr:hover{
+
+    background:#faf4e7;
+
+}
+
+/*=========================================
+DELIVERY TRACKER
+=========================================*/
+
+.delivery-tracker{
+
+    margin-top:60px;
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:22px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    animation:fadeUp .8s ease;
+
+}
+
+.delivery-tracker h2{
+
+    margin-bottom:35px;
+
+}
+
+.tracker{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.track-step{
+
+    text-align:center;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    background:#fafafa;
+
+    transition:.4s;
+
+}
+
+.track-step:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.track-step i{
+
+    font-size:34px;
+
+    color:#999;
+
+    margin-bottom:15px;
+
+}
+
+.track-step.active{
+
+    background:#b89042;
+
+    color:#fff;
+
+}
+
+.track-step.active i{
+
+    color:#fff;
+
+}
+
+/*=========================================
+FAVORITE ORDERS
+=========================================*/
+
+.favorite-orders{
+
+    margin-top:60px;
+
+}
+
+.favorite-orders h2{
+
+    margin-bottom:30px;
+
+}
+
+.favorite-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.favorite-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.45s;
+
+}
+
+.favorite-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 40px rgba(184,144,66,.25);
+
+}
+
+.favorite-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    transition:.45s;
+
+}
+
+.favorite-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.favorite-card h3{
+
+    margin:18px 0 10px;
+
+}
+
+.favorite-card span{
+
+    display:block;
+
+    color:#b89042;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.favorite-card a{
+
+    display:inline-block;
+
+    margin-bottom:25px;
+
+    padding:12px 28px;
+
+    background:#b89042;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:35px;
+
+    transition:.4s;
+
+}
+
+.favorite-card a:hover{
+
+    background:#222;
+
+    transform:scale(1.08);
+
+}
+
+/*=========================================
+PAYMENT SUMMARY
+=========================================*/
+
+.payment-summary{
+
+    margin:60px 0;
+
+}
+
+.payment-summary h2{
+
+    margin-bottom:25px;
+
+}
+
+.payment-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    animation:fadeUp .8s ease;
+
+}
+
+.payment-card p{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:16px 0;
+
+    border-bottom:1px solid #eee;
+
+    font-size:17px;
+
+}
+
+.payment-card span{
+
+    color:#b89042;
+
+    font-weight:700;
+
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.orders-hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.favorite-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.tracker{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.current-order-card{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.order-price{
+
+    margin-top:15px;
+
+}
+
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.orders-hero{
+
+    padding:30px 20px;
+
+}
+
+.orders-content h1{
+
+    font-size:34px;
+
+}
+
+.orders-image img{
+
+    max-width:320px;
+
+}
+
+.current-order-card img{
+
+    width:100%;
+
+    max-width:220px;
+
+}
+
+.favorite-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.tracker{
+
+    grid-template-columns:1fr;
+
+}
+
+.order-history{
+
+    overflow-x:auto;
+
+}
+
+.order-table{
+
+    min-width:650px;
+
+}
+
+.payment-card{
+
+    padding:25px;
+
+}
+
+}
+
+/*=========================================
+SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+.orders-content h1{
+
+    font-size:28px;
+
+}
+
+.section-title h2{
+
+    font-size:24px;
+
+}
+
+.order-food-btn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+.payment-card p{
+
+    font-size:14px;
+
+}
+
+}
+
+/*=========================================
+ANIMATIONS
+=========================================*/
+
+@keyframes fadeUp{
+
+from{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+}
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+}
+
+@keyframes floating{
+
+0%,100%{
+
+    transform:translateY(0);
+
+}
+
+50%{
+
+    transform:translateY(-15px);
+
+}
+
+}

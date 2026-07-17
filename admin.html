@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet"
+href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar" id="sidebar">
+
+<div class="logo">
+
+<a href="admin.html">
+
+<img src="Stackly-logo-Blue.webp"
+alt="Logo">
+
+</a>
+
+</div>
+
+<!--=========================================
+SIDEBAR CLOSE BUTTON
+==========================================-->
+
+<button
+class="close-sidebar"
+id="closeSidebar">
+
+    <i class="fa-solid fa-xmark"></i>
+
+</button>
+
+<ul class="menu">
+
+<li class="active">
+
+<a href="admin.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reservations.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<span>Reservations</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="orders.html">
+
+<i class="fa-solid fa-bowl-food"></i>
+
+<span>Orders</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-customer.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Customers</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="chef.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<span>Chefs</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="main">
+
+<!--=========================================
+TOPBAR
+==========================================-->
+
+<header class="topbar">
+
+<div class="left-top">
+
+<button id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<h2>
+
+Restaurant Admin Dashboard
+
+</h2>
+
+</div>
+
+<div class="right-top">
+
+<i class="fa-solid fa-envelope"></i>
+
+<span id="adminEmail">
+
+admin@gmail.com
+
+</span>
+
+</div>
+
+</header>
+
+<!--=========================================
+WELCOME
+==========================================-->
+
+<section class="welcome">
+
+<div class="welcome-content">
+
+<h1>
+
+Welcome Back, Admin 👋
+
+</h1>
+
+<p>
+
+Manage restaurant operations, reservations,
+staff, menu, customer orders and business
+analytics from one professional dashboard.
+
+</p>
+
+<a href="404-admin.html"><button>
+
+View Reports
+
+</button></a>
+
+</div>
+
+<div class="welcome-image">
+
+<img src="restaurant.webp"
+alt="Restaurant">
+
+</div>
+
+</section>
+
+
+<!--=========================================
+CHART SECTION
+==========================================-->
+
+<section class="chart-section">
+
+<div class="chart-card">
+
+<div class="card-header">
+
+<h3>
+
+Monthly Revenue
+
+</h3>
+
+</div>
+
+<canvas id="salesChart">
+
+</canvas>
+
+</div>
+
+<div class="chart-card">
+
+<div class="card-header">
+
+<h3>
+
+Today's Performance
+
+</h3>
+
+</div>
+
+<div class="progress-box">
+
+<div class="progress-item">
+
+<span>Food Orders</span>
+
+<div class="progress">
+
+<div class="fill food">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="progress-item">
+
+<span>Reservations</span>
+
+<div class="progress">
+
+<div class="fill reserve">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="progress-item">
+
+<span>Customer Satisfaction</span>
+
+<div class="progress">
+
+<div class="fill customer">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="progress-item">
+
+<span>Delivery</span>
+
+<div class="progress">
+
+<div class="fill delivery">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+RECENT ORDERS
+==========================================-->
+
+<section class="dashboard-grid">
+
+
+<div class="dashboard-card">
+
+<div class="card-header">
+
+<h3>
+Recent Orders
+</h3>
+
+<a href="404-admin.html">
+View All
+</a>
+
+</div>
+
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>
+Customer
+</th>
+
+<th>
+Food
+</th>
+
+<th>
+Amount
+</th>
+
+<th>
+Status
+</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+
+<tr>
+
+<td>
+Arun Kumar
+</td>
+
+<td>
+Chicken Biryani
+</td>
+
+<td>
+₹350
+</td>
+
+<td>
+<span class="status completed">
+Completed
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>
+Priya
+</td>
+
+<td>
+Paneer Tikka
+</td>
+
+<td>
+₹280
+</td>
+
+<td>
+<span class="status pending">
+Pending
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>
+Rahul
+</td>
+
+<td>
+Veg Meals
+</td>
+
+<td>
+₹220
+</td>
+
+<td>
+<span class="status cooking">
+Cooking
+</span>
+</td>
+
+</tr>
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+<!--=========================================
+POPULAR MENU
+==========================================-->
+
+<section class="menu-performance">
+
+
+<h2>
+Popular Dishes
+</h2>
+
+
+<div class="dish-grid">
+
+
+<div class="dish-card">
+
+<img src="biriyani.webp">
+
+<h3>
+Chicken Biryani
+</h3>
+
+<p>
+Orders : 245
+</p>
+
+</div>
+
+
+
+<div class="dish-card">
+
+<img src="blog4.webp">
+
+<h3>
+Italian Pizza
+</h3>
+
+<p>
+Orders : 180
+</p>
+
+</div>
+
+
+
+<div class="dish-card">
+
+<img src="burger.webp">
+
+<h3>
+Cheese Burger
+</h3>
+
+<p>
+Orders : 160
+</p>
+
+</div>
+
+
+
+<div class="dish-card">
+
+<img src="dessert.webp">
+
+<h3>
+Chocolate Dessert
+</h3>
+
+<p>
+Orders : 120
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!--=========================================
+CUSTOMER REVIEWS
+==========================================-->
+
+<section class="review-section">
+
+
+<h2>
+Latest Customer Reviews
+</h2>
+
+
+<div class="review-grid">
+
+
+<div class="review-card">
+
+<div class="stars">
+
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+
+</div>
+
+
+<p>
+
+"Excellent food quality and fast service."
+
+</p>
+
+
+<h4>
+- Rajesh
+</h4>
+
+
+</div>
+
+
+
+<div class="review-card">
+
+<div class="stars">
+
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+
+</div>
+
+
+<p>
+
+"Beautiful ambience and tasty dishes."
+
+</p>
+
+
+<h4>
+- Meena
+</h4>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+</div>
+<script src="admin.js"></script>
+
+</body>
+</html>

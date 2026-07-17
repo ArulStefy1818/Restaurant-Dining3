@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet"
+href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar" id="sidebar">
+
+<div class="logo">
+
+<a href="admin.html">
+
+<img src="Stackly-logo-Blue.webp"
+alt="Logo">
+
+</a>
+
+</div>
+
+<!--=========================================
+SIDEBAR CLOSE BUTTON
+==========================================-->
+
+<button
+class="close-sidebar"
+id="closeSidebar">
+
+    <i class="fa-solid fa-xmark"></i>
+
+</button>
+
+<ul class="menu">
+
+<li>
+
+<a href="admin.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="reservations.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<span>Reservations</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="orders.html">
+
+<i class="fa-solid fa-bowl-food"></i>
+
+<span>Orders</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-customer.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Customers</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="chef.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<span>Chefs</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="main">
+
+<!--=========================================
+TOPBAR
+==========================================-->
+
+<header class="topbar">
+
+<div class="left-top">
+
+<button id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<h2>
+
+Restaurant Admin Dashboard
+
+</h2>
+
+</div>
+
+<div class="right-top">
+
+<i class="fa-solid fa-envelope"></i>
+
+<span id="adminEmail">
+
+admin@gmail.com
+
+</span>
+
+</div>
+
+</header>
+
+<!--=========================================
+RESERVATION MANAGEMENT
+==========================================-->
+
+
+<section class="reservation-management">
+
+
+<!-- PAGE TITLE -->
+
+
+<div class="reservation-header">
+
+
+<div>
+
+<h1>
+Table Reservations
+</h1>
+
+
+<p>
+Manage customer bookings, table availability and reservation schedules.
+</p>
+
+
+</div>
+
+
+
+<a href="404-admin.html" class="reservation-add-btn">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Reservation
+
+</a>
+
+
+</div>
+
+<!--=========================================
+RESERVATION TABLE
+==========================================-->
+
+
+<div class="reservation-table-card">
+
+
+<div class="reservation-card-title">
+
+
+<h2>
+Today's Booking List
+</h2>
+
+
+</div>
+
+
+<div class="reservation-table-scroll">
+
+
+<table class="reservation-table">
+
+
+<thead>
+
+<tr>
+
+<th>
+Customer
+</th>
+
+
+<th>
+Contact
+</th>
+
+
+<th>
+Table
+</th>
+
+
+<th>
+Time
+</th>
+
+
+<th>
+Guests
+</th>
+
+
+<th>
+Status
+</th>
+
+
+<th>
+Action
+</th>
+
+
+</tr>
+
+</thead>
+
+
+
+<tbody>
+
+
+
+<tr>
+
+
+<td>
+
+<div class="customer-profile">
+
+<i class="fa-solid fa-user"></i>
+
+<span>
+Arun Kumar
+</span>
+
+</div>
+
+</td>
+
+
+
+<td>
+9876543210
+</td>
+
+
+
+<td>
+Table 05
+</td>
+
+
+
+<td>
+7:30 PM
+</td>
+
+
+
+<td>
+4 Guests
+</td>
+
+
+
+<td>
+
+<span class="reservation-confirmed">
+
+Confirmed
+
+</span>
+
+</td>
+
+
+
+<td>
+
+<button class="reservation-edit">
+
+<i class="fa-solid fa-pen"></i>
+
+</button>
+
+
+<button class="reservation-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+
+</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<td>
+
+<div class="customer-profile">
+
+<i class="fa-solid fa-user"></i>
+
+<span>
+Priya
+</span>
+
+</div>
+
+</td>
+
+
+
+<td>
+8765432109
+</td>
+
+
+
+<td>
+Table 12
+</td>
+
+
+
+<td>
+8:00 PM
+</td>
+
+
+
+<td>
+2 Guests
+</td>
+
+
+
+<td>
+
+<span class="reservation-pending">
+
+Pending
+
+</span>
+
+</td>
+
+
+
+<td>
+
+
+<button class="reservation-edit">
+
+<i class="fa-solid fa-pen"></i>
+
+</button>
+
+
+<button class="reservation-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+
+
+</td>
+
+
+</tr>
+
+<tr>
+
+
+<td>
+
+<div class="customer-profile">
+
+<i class="fa-solid fa-user"></i>
+
+<span>
+Karthik
+</span>
+
+</div>
+
+</td>
+
+
+
+<td>
+9988776655
+</td>
+
+
+
+<td>
+VIP 02
+</td>
+
+
+
+<td>
+9:30 PM
+</td>
+
+
+
+<td>
+6 Guests
+</td>
+
+
+
+<td>
+
+<span class="reservation-cancelled">
+
+Cancelled
+
+</span>
+
+</td>
+
+
+
+<td>
+
+
+<button class="reservation-edit">
+
+<i class="fa-solid fa-pen"></i>
+
+</button>
+
+
+<button class="reservation-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+
+
+</td>
+
+
+</tr>
+
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+</div>
+
+<!--=========================================
+UPCOMING RESERVATIONS
+==========================================-->
+
+
+<div class="upcoming-reservation-box">
+
+
+<h2>
+Upcoming Reservations
+</h2>
+
+
+
+<div class="upcoming-list">
+
+
+
+<div class="upcoming-item">
+
+
+<div>
+
+<i class="fa-solid fa-calendar-check"></i>
+
+</div>
+
+
+<section>
+
+<h3>
+Rahul
+</h3>
+
+
+<p>
+Tomorrow • Table 08 • 7 Guests
+</p>
+
+
+</section>
+
+
+
+<span>
+6:45 PM
+</span>
+
+
+
+</div>
+
+<div class="upcoming-item">
+
+
+<div>
+
+<i class="fa-solid fa-calendar-check"></i>
+
+</div>
+
+
+<section>
+
+<h3>
+Meena
+</h3>
+
+
+<p>
+Tomorrow • Table 15 • 3 Guests
+</p>
+
+
+</section>
+
+
+
+<span>
+8:15 PM
+</span>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+</div>
+<script src="admin.js"></script>
+
+</body>
+</html>

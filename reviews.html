@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="customer-sidebar" id="customerSidebar">
+
+    <!-- Logo -->
+
+    <div class="customer-logo">
+
+        <a href="customer.html">
+
+            <img src="Stackly-logo-Blue.webp"
+                 alt="Candore Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <button
+    class="sidebar-close"
+    id="sidebarClose">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Menu -->
+
+    <ul class="customer-menu">
+
+        <li>
+
+            <a href="customer.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="restaurant-menu.html">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <span>Restaurant Menu</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="client-reservation.html">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <span>Reservations</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="myorders.html">
+
+                <i class="fa-solid fa-bowl-food"></i>
+
+                <span>My Orders</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="offers.html">
+
+                <i class="fa-solid fa-tags"></i>
+
+                <span>Offers</span>
+
+            </a>
+
+        </li>
+
+        <li class="active">
+
+            <a href="reviews.html">
+
+                <i class="fa-solid fa-star"></i>
+
+                <span>Reviews</span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- Sidebar Overlay -->
+
+<div class="sidebar-overlay"
+id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="customer-main">
+
+    <!--=====================================
+    TOPBAR
+    ======================================-->
+
+    <header class="customer-topbar">
+
+        <div class="topbar-left">
+
+            <button id="menuBtn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <h2>
+
+                Customer Dashboard
+
+            </h2>
+
+        </div>
+
+        <div class="topbar-right">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="customerEmail">
+
+                customer@gmail.com
+
+            </span>
+
+        </div>
+
+    </header>
+
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+
+</html>

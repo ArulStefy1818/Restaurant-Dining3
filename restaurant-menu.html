@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="customer-sidebar" id="customerSidebar">
+
+    <!-- Logo -->
+
+    <div class="customer-logo">
+
+        <a href="customer.html">
+
+            <img src="Stackly-logo-Blue.webp"
+                 alt="Candore Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <button
+    class="sidebar-close"
+    id="sidebarClose">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Menu -->
+
+    <ul class="customer-menu">
+
+        <li>
+
+            <a href="customer.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+        </li>
+
+        <li class="active">
+
+            <a href="restaurant-menu.html">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <span>Restaurant Menu</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="client-reservation.html">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <span>Reservations</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="myorders.html">
+
+                <i class="fa-solid fa-bowl-food"></i>
+
+                <span>My Orders</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="offers.html">
+
+                <i class="fa-solid fa-tags"></i>
+
+                <span>Offers</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="reviews.html">
+
+                <i class="fa-solid fa-star"></i>
+
+                <span>Reviews</span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- Sidebar Overlay -->
+
+<div class="sidebar-overlay"
+id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="customer-main">
+
+    <!--=====================================
+    TOPBAR
+    ======================================-->
+
+    <header class="customer-topbar">
+
+        <div class="topbar-left">
+
+            <button id="menuBtn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <h2>
+
+                Customer Dashboard
+
+            </h2>
+
+        </div>
+
+        <div class="topbar-right">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="customerEmail">
+
+                customer@gmail.com
+
+            </span>
+
+        </div>
+
+    </header>
+
+    <!--=========================================
+MENU HERO
+==========================================-->
+
+<section class="menu-hero">
+
+    <div class="menu-hero-content">
+
+        <h1>
+            Explore Our Delicious Menu
+        </h1>
+
+        <p>
+            Freshly prepared dishes with premium ingredients,
+            crafted by our experienced chefs.
+        </p>
+
+    </div>
+
+</section>
+
+<!--=========================================
+FEATURED MENU
+==========================================-->
+
+<section class="restaurant-menu-section">
+
+    <div class="section-heading">
+
+        <h2>Today's Special</h2>
+
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="menu-card">
+
+            <img src="blog6.webp" alt="Chicken Biryani">
+
+            <div class="menu-content">
+
+                <h3>Chicken Dum Biryani</h3>
+
+                <p>
+                    Traditional dum biryani served with raita and gravy.
+                </p>
+
+                <div class="menu-footer">
+
+                    <span>₹299</span>
+
+                    <a href="404-client.html">Order Now</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card">
+
+            <img src="grill-chicken.webp" alt="Grilled Chicken">
+
+            <div class="menu-content">
+
+                <h3>Grilled Chicken</h3>
+
+                <p>
+                    Smoky grilled chicken with fresh vegetables.
+                </p>
+
+                <div class="menu-footer">
+
+                    <span>₹399</span>
+
+                    <a href="404-client.html">Order Now</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card">
+
+            <img src="paneer-tikka.webp" alt="Paneer Tikka">
+
+            <div class="menu-content">
+
+                <h3>Paneer Tikka</h3>
+
+                <p>
+                    Fresh paneer cubes grilled with Indian spices.
+                </p>
+
+                <div class="menu-footer">
+
+                    <span>₹249</span>
+
+                    <a href="404-client.html">Order Now</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+POPULAR DISHES
+==========================================-->
+
+<section class="popular-food">
+
+    <h2>Popular Dishes</h2>
+
+    <div class="popular-grid">
+
+        <div class="popular-card">
+
+            <img src="blog4.webp" alt="Pizza">
+
+            <h3>Veg Pizza</h3>
+
+            <span>₹349</span>
+
+        </div>
+
+        <div class="popular-card">
+
+            <img src="burger.webp" alt="Burger">
+
+            <h3>Cheese Burger</h3>
+
+            <span>₹199</span>
+
+        </div>
+
+        <div class="popular-card">
+
+            <img src="hakka-noodles.webp" alt="Noodles">
+
+            <h3>Hakka Noodles</h3>
+
+            <span>₹229</span>
+
+        </div>
+
+        <div class="popular-card">
+
+            <img src="chicken-fried-rice.webp" alt="Fried Rice">
+
+            <h3>Chicken Fried Rice</h3>
+
+            <span>₹259</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+BEVERAGES
+==========================================-->
+
+<section class="drinks-section">
+
+    <h2>Refreshing Drinks</h2>
+
+    <div class="drink-grid">
+
+        <div class="drink-card">
+
+            <img src="cold-coffee.webp" alt="Cold Coffee">
+
+            <h3>Cold Coffee</h3>
+
+            <span>₹149</span>
+
+        </div>
+
+        <div class="drink-card">
+
+            <img src="juice.webp" alt="Fresh Juice">
+
+            <h3>Fresh Orange Juice</h3>
+
+            <span>₹129</span>
+
+        </div>
+
+        <div class="drink-card">
+
+            <img src="milkshake.webp" alt="Milkshake">
+
+            <h3>Chocolate Shake</h3>
+
+            <span>₹179</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+DESSERTS
+==========================================-->
+
+<section class="dessert-section">
+
+    <h2>Sweet Desserts</h2>
+
+    <div class="dessert-grid">
+
+        <div class="dessert-card">
+
+            <img src="ice-cream.webp" alt="Ice Cream">
+
+            <h3>Vanilla Ice Cream</h3>
+
+            <span>₹99</span>
+
+        </div>
+
+        <div class="dessert-card">
+
+            <img src="brownie.webp" alt="Brownie">
+
+            <h3>Chocolate Brownie</h3>
+
+            <span>₹159</span>
+
+        </div>
+
+        <div class="dessert-card">
+
+            <img src="red-velvet-cake.jpg" alt="Cake">
+
+            <h3>Red Velvet Cake</h3>
+
+            <span>₹199</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+SPECIAL OFFER
+==========================================-->
+
+<section class="menu-offer">
+
+    <div class="offer-content">
+
+        <h2>Weekend Special Offer</h2>
+
+        <p>
+
+            Get <strong>20% OFF</strong> on orders above ₹999.
+
+        </p>
+
+        <a href="404-client.html">
+
+            Claim Offer
+
+        </a>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+
+</html>

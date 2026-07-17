@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="customer-sidebar" id="customerSidebar">
+
+    <!-- Logo -->
+
+    <div class="customer-logo">
+
+        <a href="customer.html">
+
+            <img src="Stackly-logo-Blue.webp"
+                 alt="Candore Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <button
+    class="sidebar-close"
+    id="sidebarClose">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Menu -->
+
+    <ul class="customer-menu">
+
+        <li class="active">
+
+            <a href="customer.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="restaurant-menu.html">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <span>Restaurant Menu</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="client-reservation.html">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <span>Reservations</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="myorders.html">
+
+                <i class="fa-solid fa-bowl-food"></i>
+
+                <span>My Orders</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="offers.html">
+
+                <i class="fa-solid fa-tags"></i>
+
+                <span>Offers</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="reviews.html">
+
+                <i class="fa-solid fa-star"></i>
+
+                <span>Reviews</span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- Sidebar Overlay -->
+
+<div class="sidebar-overlay"
+id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="customer-main">
+
+    <!--=====================================
+    TOPBAR
+    ======================================-->
+
+    <header class="customer-topbar">
+
+        <div class="topbar-left">
+
+            <button id="menuBtn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <h2>
+
+                Customer Dashboard
+
+            </h2>
+
+        </div>
+
+        <div class="topbar-right">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="customerEmail">
+
+                customer@gmail.com
+
+            </span>
+
+        </div>
+
+    </header>
+
+    <!--=====================================
+    WELCOME SECTION
+    ======================================-->
+
+    <section class="customer-welcome">
+
+        <div class="welcome-content">
+
+            <h1>
+
+                Welcome to Candore Restaurant
+
+            </h1>
+
+            <p>
+
+                Explore delicious meals, reserve your favorite table,
+                track your orders and enjoy exclusive dining offers.
+
+            </p>
+
+            <a href="404-client.html"
+               class="explore-menu-btn">
+
+                Explore Menu
+
+            </a>
+
+        </div>
+
+        <div class="welcome-image">
+
+            <img src="restaurant-client.webp"
+                 alt="Restaurant">
+
+        </div>
+
+    </section>
+
+<!--=========================================
+FEATURED MENU
+==========================================-->
+
+<section class="featured-menu">
+
+    <div class="section-title">
+
+        <h2>Today's Special Menu</h2>
+
+        <a href="404-client.html">View All</a>
+
+    </div>
+
+    <div class="featured-grid">
+
+        <div class="food-card">
+
+            <img src="biriyani.webp" alt="Chicken Biryani">
+
+            <h3>Chicken Biryani</h3>
+
+            <p>Spicy Dum Biryani with Raita</p>
+
+            <span>₹299</span>
+
+            <a href="404-client.html" class="food-btn">Order Now</a>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="grill-chicken.webp" alt="Grilled Chicken">
+
+            <h3>Grilled Chicken</h3>
+
+            <p>Served with Fries & Sauce</p>
+
+            <span>₹399</span>
+
+            <a href="404-client.html" class="food-btn">Order Now</a>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="paneer-tikka.webp" alt="Paneer Tikka">
+
+            <h3>Paneer Tikka</h3>
+
+            <p>Fresh Cottage Cheese Starter</p>
+
+            <span>₹249</span>
+
+            <a href="404-client.html" class="food-btn">Order Now</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+RECENT ORDERS
+==========================================-->
+
+<section class="recent-orders">
+
+    <div class="section-title">
+
+        <h2>Recent Orders</h2>
+
+        <a href="404-client.html">View All</a>
+
+    </div>
+
+    <div class="order-list">
+
+        <div class="order-item">
+
+            <i class="fa-solid fa-bowl-food"></i>
+
+            <div>
+
+                <h3>Chicken Biryani</h3>
+
+                <p>Delivered Successfully</p>
+
+            </div>
+
+            <span>₹299</span>
+
+        </div>
+
+        <div class="order-item">
+
+            <i class="fa-solid fa-pizza-slice"></i>
+
+            <div>
+
+                <h3>Veg Pizza</h3>
+
+                <p>Preparing</p>
+
+            </div>
+
+            <span>₹349</span>
+
+        </div>
+
+        <div class="order-item">
+
+            <i class="fa-solid fa-mug-hot"></i>
+
+            <div>
+
+                <h3>Cold Coffee</h3>
+
+                <p>Delivered</p>
+
+            </div>
+
+            <span>₹149</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+UPCOMING RESERVATION
+==========================================-->
+
+<section class="reservation-card">
+
+    <div class="reservation-info">
+
+        <h2>Your Next Reservation</h2>
+
+        <p>
+
+            <strong>Date:</strong> 20 July 2026
+
+        </p>
+
+        <p>
+
+            <strong>Time:</strong> 7:30 PM
+
+        </p>
+
+        <p>
+
+            <strong>Table:</strong> VIP Table 03
+
+        </p>
+
+        <a href="404-client.html" class="reservation-btn">
+
+            Manage Reservation
+
+        </a>
+
+    </div>
+
+    <img src="restaurant-table.webp"
+         alt="Reservation">
+
+</section>
+
+<!--=========================================
+SPECIAL OFFERS
+==========================================-->
+
+<section class="offers-section">
+
+    <h2>Exclusive Offers</h2>
+
+    <div class="offers-grid">
+
+        <div class="offer-card">
+
+            <i class="fa-solid fa-percent"></i>
+
+            <h3>20% OFF</h3>
+
+            <p>Weekend Family Dinner</p>
+
+        </div>
+
+        <div class="offer-card">
+
+            <i class="fa-solid fa-cake-candles"></i>
+
+            <h3>Birthday Offer</h3>
+
+            <p>Free Dessert on Birthday</p>
+
+        </div>
+
+        <div class="offer-card">
+
+            <i class="fa-solid fa-gift"></i>
+
+            <h3>Reward Points</h3>
+
+            <p>Earn Points Every Order</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+CUSTOMER REVIEW
+==========================================-->
+
+<section class="review-section">
+
+    <h2>Your Latest Review</h2>
+
+    <div class="review-card">
+
+        <div class="stars">
+
+            ★★★★★
+
+        </div>
+
+        <p>
+
+            Amazing ambience, delicious food and excellent customer service.
+            Highly recommended for family dinners.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!--=========================================
+ACCOUNT SUMMARY
+==========================================-->
+
+<section class="account-summary">
+
+    <div class="account-card">
+
+        <i class="fa-solid fa-user"></i>
+
+        <div>
+
+            <h3>Profile</h3>
+
+            <p>Manage your account information.</p>
+
+        </div>
+
+        <a href="404-client.html">Edit</a>
+
+    </div>
+
+    <div class="account-card">
+
+        <i class="fa-solid fa-lock"></i>
+
+        <div>
+
+            <h3>Password</h3>
+
+            <p>Update your account security.</p>
+
+        </div>
+
+        <a href="404-client.html">Change</a>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+
+</html>

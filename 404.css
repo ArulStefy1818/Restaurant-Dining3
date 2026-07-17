@@ -1,0 +1,610 @@
+/*=========================================
+GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/*=========================================
+RESET
+=========================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#081612;
+
+    overflow-x:hidden;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+/*=========================================
+404 SECTION
+=========================================*/
+
+/*=========================================
+404 SECTION
+=========================================*/
+
+.error-section{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+    linear-gradient(rgba(0,0,0,.78),
+    rgba(0,0,0,.85)),
+    url("images/error-bg.webp")
+    center center/cover no-repeat;
+
+}
+
+/*=========================================
+ANIMATED BACKGROUND
+=========================================*/
+
+.error-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:650px;
+    height:650px;
+
+    background:rgba(212,175,55,.08);
+
+    border-radius:50%;
+
+    top:-180px;
+    left:-180px;
+
+    animation:circleMove 12s linear infinite;
+
+}
+
+.error-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:420px;
+    height:420px;
+
+    border:2px solid rgba(212,175,55,.15);
+
+    border-radius:50%;
+
+    right:-120px;
+    bottom:-120px;
+
+    animation:rotateCircle 20s linear infinite;
+
+}
+
+@keyframes circleMove{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(50px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes rotateCircle{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*=========================================
+CONTENT
+=========================================*/
+
+/*=========================================
+CONTENT
+=========================================*/
+
+.error-content{
+
+    position:relative;
+
+    z-index:5;
+
+    width:100%;
+    max-width:700px;
+
+    margin:0 auto;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+}
+
+/*=========================================
+TAG
+=========================================*/
+
+.error-tag{
+
+    display:inline-block;
+
+    color:#d4af37;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+}
+
+/*=========================================
+404
+=========================================*/
+
+.error-content h1{
+
+    font-size:180px;
+
+    color:#d4af37;
+
+    line-height:1;
+
+    font-family:'Cormorant Garamond',serif;
+
+    text-shadow:
+    0 0 25px rgba(212,175,55,.45);
+
+    animation:float404 4s ease-in-out infinite;
+
+}
+
+@keyframes float404{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+/*=========================================
+TITLE
+=========================================*/
+
+.error-content h2{
+
+    color:#fff;
+
+    font-size:42px;
+
+    margin-top:15px;
+
+    font-family:'Cormorant Garamond',serif;
+
+}
+
+/*=========================================
+TEXT
+=========================================*/
+
+.error-content p{
+
+    color:#d4d4d4;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    max-width:650px;
+
+    margin:25px auto 45px;
+
+}
+
+/*=========================================
+BUTTONS
+=========================================*/
+
+.error-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.home-btn,
+.back-btn{
+
+    padding:16px 38px;
+
+    border-radius:50px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.45s;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+/* Home */
+
+.home-btn{
+
+    background:#d4af37;
+
+    color:#111;
+
+    border:2px solid #d4af37;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.home-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:#fff;
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.45s;
+
+}
+
+.home-btn:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+.home-btn span,
+.home-btn i{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.home-btn:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(212,175,55,.35);
+
+}
+
+/* Back */
+
+.back-btn{
+
+    background:transparent;
+
+    color:#fff;
+
+    border:2px solid #d4af37;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.back-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:100%;
+
+    left:0;
+
+    top:0;
+
+    background:#d4af37;
+
+    transition:.45s;
+
+    z-index:-1;
+
+}
+
+.back-btn:hover::before{
+
+    width:100%;
+
+}
+
+.back-btn:hover{
+
+    color:#111;
+
+    transform:translateY(-8px);
+
+}
+
+/*=========================================
+ICONS
+=========================================*/
+
+.home-btn i,
+.back-btn i{
+
+    transition:.4s;
+
+}
+
+.home-btn:hover i{
+
+    transform:rotate(-20deg);
+
+}
+
+.back-btn:hover i{
+
+    transform:translateX(-6px);
+
+}
+
+/*=========================================
+SMALL DECORATION
+=========================================*/
+
+.error-content::before{
+
+    content:"🍽";
+
+    position:absolute;
+
+    top:-60px;
+    right:20px;
+
+    font-size:45px;
+
+    animation:spinPlate 8s linear infinite;
+
+}
+
+@keyframes spinPlate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.error-content h1{
+
+    font-size:140px;
+
+}
+
+.error-content h2{
+
+    font-size:34px;
+
+}
+
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.error-section{
+
+    padding:80px 0;
+
+}
+
+.error-content h1{
+
+    font-size:110px;
+
+}
+
+.error-content h2{
+
+    font-size:28px;
+
+}
+
+.error-content p{
+
+    font-size:15px;
+
+    margin:20px auto 35px;
+
+}
+
+.error-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.home-btn,
+.back-btn{
+
+    width:250px;
+
+    justify-content:center;
+
+    padding:15px;
+
+}
+
+.error-content::before{
+
+    font-size:34px;
+
+    top:-40px;
+
+}
+
+}
+
+/*=========================================
+SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+.error-content h1{
+
+    font-size:90px;
+
+}
+
+.error-content h2{
+
+    font-size:22px;
+
+}
+
+.error-tag{
+
+    font-size:13px;
+
+}
+
+.error-content p{
+
+    font-size:14px;
+
+    line-height:1.7;
+
+}
+
+.home-btn,
+.back-btn{
+
+    width:100%;
+
+}
+
+}

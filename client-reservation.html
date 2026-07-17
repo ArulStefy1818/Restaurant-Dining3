@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="customer-sidebar" id="customerSidebar">
+
+    <!-- Logo -->
+
+    <div class="customer-logo">
+
+        <a href="customer.html">
+
+            <img src="Stackly-logo-Blue.webp"
+                 alt="Candore Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <button
+    class="sidebar-close"
+    id="sidebarClose">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Menu -->
+
+    <ul class="customer-menu">
+
+        <li>
+
+            <a href="customer.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="restaurant-menu.html">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <span>Restaurant Menu</span>
+
+            </a>
+
+        </li>
+
+        <li class="active">
+
+            <a href="client-reservation.html">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <span>Reservations</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="myorders.html">
+
+                <i class="fa-solid fa-bowl-food"></i>
+
+                <span>My Orders</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="offers.html">
+
+                <i class="fa-solid fa-tags"></i>
+
+                <span>Offers</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="reviews.html">
+
+                <i class="fa-solid fa-star"></i>
+
+                <span>Reviews</span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- Sidebar Overlay -->
+
+<div class="sidebar-overlay"
+id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="customer-main">
+
+    <!--=====================================
+    TOPBAR
+    ======================================-->
+
+    <header class="customer-topbar">
+
+        <div class="topbar-left">
+
+            <button id="menuBtn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <h2>
+
+                Customer Dashboard
+
+            </h2>
+
+        </div>
+
+        <div class="topbar-right">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="customerEmail">
+
+                customer@gmail.com
+
+            </span>
+
+        </div>
+
+    </header>
+
+<!--=========================================
+RESERVATION HERO
+==========================================-->
+
+<section class="reservation-hero">
+
+    <div class="reservation-content">
+
+        <h1>
+            Reserve Your Perfect Dining Experience
+        </h1>
+
+        <p>
+            Book your favorite table in advance and enjoy a memorable dining experience with your family and friends.
+        </p>
+
+        <a href="404-client.html"
+           class="book-table-btn">
+
+            <i class="fa-solid fa-calendar-plus"></i>
+
+            Book a Table
+
+        </a>
+
+    </div>
+
+    <div class="reservation-image">
+
+        <img src="vip-table.webp"
+             alt="Reservation">
+
+    </div>
+
+</section>
+
+<!--=========================================
+UPCOMING RESERVATION
+==========================================-->
+
+<section class="upcoming-reservation">
+
+    <div class="section-title">
+
+        <h2>
+            Upcoming Reservation
+        </h2>
+
+    </div>
+
+    <div class="reservation-card">
+
+        <div class="reservation-details">
+
+            <h3>
+                Candore Restaurant
+            </h3>
+
+            <p>
+
+                <i class="fa-solid fa-calendar"></i>
+
+                20 July 2026
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-clock"></i>
+
+                7:30 PM
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-users"></i>
+
+                4 Guests
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-chair"></i>
+
+                VIP Table - 03
+
+            </p>
+
+            <span class="reservation-status">
+
+                Confirmed
+
+            </span>
+
+        </div>
+
+        <img src="restaurant-table.webp"
+             alt="VIP Table">
+
+    </div>
+
+</section>
+
+<!--=========================================
+RESERVATION HISTORY
+==========================================-->
+
+<section class="reservation-history">
+
+    <div class="section-title">
+
+        <h2>
+
+            Reservation History
+
+        </h2>
+
+    </div>
+
+    <table class="reservation-table">
+
+        <thead>
+
+            <tr>
+
+                <th>Date</th>
+
+                <th>Guests</th>
+
+                <th>Table</th>
+
+                <th>Status</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>15 Jul 2026</td>
+
+                <td>2</td>
+
+                <td>Table 06</td>
+
+                <td>
+                    <span class="completed">
+                        Completed
+                    </span>
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>08 Jul 2026</td>
+
+                <td>5</td>
+
+                <td>VIP 02</td>
+
+                <td>
+                    <span class="completed">
+                        Completed
+                    </span>
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>28 Jun 2026</td>
+
+                <td>3</td>
+
+                <td>Table 11</td>
+
+                <td>
+                    <span class="cancelled">
+                        Cancelled
+                    </span>
+                </td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<!--=========================================
+AVAILABLE TIME SLOTS
+==========================================-->
+
+<section class="time-slots">
+
+    <h2>
+
+        Available Time Slots
+
+    </h2>
+
+    <div class="slot-grid">
+
+        <div class="slot-card">
+
+            12:00 PM
+
+        </div>
+
+        <div class="slot-card">
+
+            1:30 PM
+
+        </div>
+
+        <div class="slot-card">
+
+            3:00 PM
+
+        </div>
+
+        <div class="slot-card">
+
+            6:30 PM
+
+        </div>
+
+        <div class="slot-card active-slot">
+
+            7:30 PM
+
+        </div>
+
+        <div class="slot-card">
+
+            9:00 PM
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+RESTAURANT POLICIES
+==========================================-->
+
+<section class="reservation-policy">
+
+    <h2>
+
+        Reservation Guidelines
+
+    </h2>
+
+    <div class="policy-list">
+
+        <div class="policy-item">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <p>
+                Please arrive at least 10 minutes before your reservation time.
+            </p>
+
+        </div>
+
+        <div class="policy-item">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <p>
+                Reservations can be cancelled up to 2 hours before your booking.
+            </p>
+
+        </div>
+
+        <div class="policy-item">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <p>
+                VIP tables are subject to availability.
+            </p>
+
+        </div>
+
+        <div class="policy-item">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <p>
+                Special requests can be added while booking.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+
+</html>

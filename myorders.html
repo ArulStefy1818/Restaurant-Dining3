@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="customer-sidebar" id="customerSidebar">
+
+    <!-- Logo -->
+
+    <div class="customer-logo">
+
+        <a href="customer.html">
+
+            <img src="Stackly-logo-Blue.webp"
+                 alt="Candore Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <button
+    class="sidebar-close"
+    id="sidebarClose">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Menu -->
+
+    <ul class="customer-menu">
+
+        <li>
+
+            <a href="customer.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="restaurant-menu.html">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <span>Restaurant Menu</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="client-reservation.html">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <span>Reservations</span>
+
+            </a>
+
+        </li>
+
+        <li class="active">
+
+            <a href="myorders.html">
+
+                <i class="fa-solid fa-bowl-food"></i>
+
+                <span>My Orders</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="offers.html">
+
+                <i class="fa-solid fa-tags"></i>
+
+                <span>Offers</span>
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="reviews.html">
+
+                <i class="fa-solid fa-star"></i>
+
+                <span>Reviews</span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- Sidebar Overlay -->
+
+<div class="sidebar-overlay"
+id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="customer-main">
+
+    <!--=====================================
+    TOPBAR
+    ======================================-->
+
+    <header class="customer-topbar">
+
+        <div class="topbar-left">
+
+            <button id="menuBtn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <h2>
+
+                Customer Dashboard
+
+            </h2>
+
+        </div>
+
+        <div class="topbar-right">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="customerEmail">
+
+                customer@gmail.com
+
+            </span>
+
+        </div>
+
+    </header>
+
+<!--=========================================
+MY ORDERS HERO
+==========================================-->
+
+<section class="orders-hero">
+
+    <div class="orders-content">
+
+        <h1>
+            My Orders
+        </h1>
+
+        <p>
+            View your current orders, track deliveries, reorder your favorite meals and manage your order history.
+        </p>
+
+        <a href="restaurant-menu.html"
+           class="order-food-btn">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            Order Food
+
+        </a>
+
+    </div>
+
+    <div class="orders-image">
+
+        <img src="my-orders.webp"
+             alt="My Orders">
+
+    </div>
+
+</section>
+
+<!--=========================================
+CURRENT ORDERS
+==========================================-->
+
+<section class="current-orders">
+
+    <div class="section-title">
+
+        <h2>Current Orders</h2>
+
+    </div>
+
+    <div class="current-order-card">
+
+        <img src="food1.webp"
+             alt="Chicken Biryani">
+
+        <div class="order-info">
+
+            <h3>Chicken Dum Biryani</h3>
+
+            <p>Order ID : #CDR1025</p>
+
+            <p>Quantity : 2</p>
+
+            <p>Ordered : Today, 1:15 PM</p>
+
+            <span class="preparing">
+
+                Preparing
+
+            </span>
+
+        </div>
+
+        <div class="order-price">
+
+            <h3>₹598</h3>
+
+        </div>
+
+    </div>
+
+    <div class="current-order-card">
+
+        <img src="food2.webp"
+             alt="Grilled Chicken">
+
+        <div class="order-info">
+
+            <h3>Grilled Chicken</h3>
+
+            <p>Order ID : #CDR1026</p>
+
+            <p>Quantity : 1</p>
+
+            <p>Ordered : Today, 2:00 PM</p>
+
+            <span class="delivery">
+
+                Out For Delivery
+
+            </span>
+
+        </div>
+
+        <div class="order-price">
+
+            <h3>₹399</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+ORDER HISTORY
+==========================================-->
+
+<section class="order-history">
+
+    <div class="section-title">
+
+        <h2>Order History</h2>
+
+    </div>
+
+    <table class="order-table">
+
+        <thead>
+
+            <tr>
+
+                <th>Order ID</th>
+
+                <th>Date</th>
+
+                <th>Items</th>
+
+                <th>Total</th>
+
+                <th>Status</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>#CDR1001</td>
+
+                <td>15 Jul 2026</td>
+
+                <td>Chicken Biryani</td>
+
+                <td>₹299</td>
+
+                <td>
+
+                    <span class="completed">
+
+                        Delivered
+
+                    </span>
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>#CDR0998</td>
+
+                <td>12 Jul 2026</td>
+
+                <td>Pizza Combo</td>
+
+                <td>₹699</td>
+
+                <td>
+
+                    <span class="completed">
+
+                        Delivered
+
+                    </span>
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>#CDR0992</td>
+
+                <td>08 Jul 2026</td>
+
+                <td>Burger Meal</td>
+
+                <td>₹399</td>
+
+                <td>
+
+                    <span class="cancelled">
+
+                        Cancelled
+
+                    </span>
+
+                </td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<!--=========================================
+DELIVERY TRACKER
+==========================================-->
+
+<section class="delivery-tracker">
+
+    <h2>
+
+        Delivery Progress
+
+    </h2>
+
+    <div class="tracker">
+
+        <div class="track-step active">
+
+            <i class="fa-solid fa-receipt"></i>
+
+            <span>Order Placed</span>
+
+        </div>
+
+        <div class="track-step active">
+
+            <i class="fa-solid fa-kitchen-set"></i>
+
+            <span>Preparing</span>
+
+        </div>
+
+        <div class="track-step">
+
+            <i class="fa-solid fa-motorcycle"></i>
+
+            <span>On Delivery</span>
+
+        </div>
+
+        <div class="track-step">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>Delivered</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+FAVORITE ORDERS
+==========================================-->
+
+<section class="favorite-orders">
+
+    <h2>
+
+        Order Again
+
+    </h2>
+
+    <div class="favorite-grid">
+
+        <div class="favorite-card">
+
+            <img src="food3.webp"
+                 alt="Paneer Tikka">
+
+            <h3>Paneer Tikka</h3>
+
+            <span>₹249</span>
+
+            <a href="#">Order Again</a>
+
+        </div>
+
+        <div class="favorite-card">
+
+            <img src="food4.webp"
+                 alt="Pizza">
+
+            <h3>Veg Pizza</h3>
+
+            <span>₹349</span>
+
+            <a href="#">Order Again</a>
+
+        </div>
+
+        <div class="favorite-card">
+
+            <img src="food5.webp"
+                 alt="Burger">
+
+            <h3>Cheese Burger</h3>
+
+            <span>₹199</span>
+
+            <a href="#">Order Again</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+PAYMENT SUMMARY
+==========================================-->
+
+<section class="payment-summary">
+
+    <h2>
+
+        Payment Summary
+
+    </h2>
+
+    <div class="payment-card">
+
+        <p>
+
+            Total Orders
+
+            <span>28</span>
+
+        </p>
+
+        <p>
+
+            Total Amount
+
+            <span>₹8,450</span>
+
+        </p>
+
+        <p>
+
+            Reward Points
+
+            <span>820</span>
+
+        </p>
+
+        <p>
+
+            Preferred Payment
+
+            <span>UPI</span>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="customer.js"></script>
+
+</body>
+
+</html>

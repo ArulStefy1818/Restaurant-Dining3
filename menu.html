@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Candore | Restaurant & Dining</title>
+
+<link rel="stylesheet" href="index.css">
+
+<link rel="stylesheet" href="style.css">
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+rel="stylesheet">
+
+<link
+href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--============================
+HEADER
+=============================-->
+
+<header id="header">
+
+<div class="container">
+
+<a href="index.html" class="logo">
+
+<img src="Stackly-logo-Blue.webp" alt="Logo">
+
+</a>
+
+<nav class="navbar">
+
+<ul>
+
+<li>
+    <a href="index.html">
+        <span>H</span>
+        <span>o</span>
+        <span>m</span>
+        <span>e</span>
+    </a>
+</li>
+
+<li>
+    <a href="about.html" >
+        <span>A</span>
+        <span>b</span>
+        <span>o</span>
+        <span>u</span>
+        <span>t</span>
+    </a>
+</li>
+
+<li>
+    <a href="menu.html" class="active">
+        <span>M</span>
+        <span>e</span>
+        <span>n</span>
+        <span>u</span>
+    </a>
+</li>
+
+<li>
+    <a href="dining.html">
+        <span>D</span>
+        <span>i</span>
+        <span>n</span>
+        <span>i</span>
+        <span>n</span>
+        <span>g</span>
+    </a>
+</li>
+
+<li>
+    <a href="services.html">
+        <span>S</span>
+        <span>e</span>
+        <span>r</span>
+        <span>v</span>
+        <span>i</span>
+        <span>c</span>
+        <span>e</span>
+        <span>s</span>
+    </a>
+</li>
+
+<li>
+    <a href="blog.html">
+        <span>B</span>
+        <span>l</span>
+        <span>o</span>
+        <span>g</span>
+    </a>
+</li>
+
+<li>
+    <a href="contact.html">
+        <span>C</span>
+        <span>o</span>
+        <span>n</span>
+        <span>t</span>
+        <span>a</span>
+        <span>c</span>
+        <span>t</span>
+    </a>
+</li>
+
+</ul>
+
+</nav>
+<div class="header-right">
+
+    <!-- Cart -->
+
+    <a href="cart.html" class="cart-icon">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span id="cart-count">0</span>
+
+    </a>
+
+    <!-- Login -->
+
+    <a href="login.html" class="login-btn">
+
+        <i class="fa-solid fa-user"></i>
+
+        Login
+
+    </a>
+
+    <!-- Hamburger -->
+
+    <div class="hamburger">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+</div>
+
+</div>
+
+</header>
+
+<!--============================
+MOBILE MENU
+=============================-->
+
+<div class="mobile-menu">
+
+<div class="close-menu">
+
+<i class="fa-solid fa-xmark"></i>
+
+</div>
+
+<a href="index.html">
+
+<img src="Stackly-logo-Blue.webp">
+
+</a>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="menu.html">Menu</a></li>
+
+<li><a href="dining.html">Dining</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<a href="login.html" class="mobile-login">
+
+Login
+
+</a>
+
+</div>
+
+<!--=========================================
+MENU PAGE BANNER
+==========================================-->
+
+<section class="page-banner">
+
+    <div class="page-overlay"></div>
+
+    <div class="container">
+
+        <div class="page-content"
+             data-aos="zoom-in"
+             data-aos-duration="1200">
+
+            <span class="page-tag">
+
+                ✦ Explore Our Signature Dishes
+
+            </span>
+
+            <h1>
+
+                Our Menu
+
+            </h1>
+
+            <p>
+
+                Discover a carefully curated selection of gourmet appetizers,
+                handcrafted main courses, fresh seafood, premium steaks,
+                delightful desserts, and refreshing beverages prepared by our
+                expert chefs.
+
+            </p>
+
+            <div class="breadcrumb">
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+                <span>
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                </span>
+
+                <strong>
+
+                    Menu
+
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+MENU SECTION
+==========================================-->
+
+<section class="menu-section" id="menu">
+
+    <div class="container">
+
+        <!-- Heading -->
+
+        <div class="menu-heading">
+
+            <span class="menu-tag"
+                  data-aos="fade-up">
+
+                SAVOR THE FLAVORS
+
+            </span>
+
+            <h2 data-aos="fade-up"
+                data-aos-delay="200">
+
+                Taste Our Best
+
+            </h2>
+
+        </div>
+
+        <!-- Category Buttons -->
+
+        <div class="menu-filter"
+             data-aos="fade-up"
+             data-aos-delay="300">
+
+            <button class="filter-btn active"
+                    data-filter="all">
+
+                All Items
+
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="main-course">
+
+                Main Course
+
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="dessert">
+
+                Desserts
+
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="salad">
+
+                Salads
+
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="drinks">
+
+                Drinks
+
+            </button>
+
+        </div>
+
+        <!-- Menu Grid -->
+
+        <div class="menu-grid">
+
+            <!-- Item 1 -->
+
+            <div class="menu-card main-course"
+                 data-aos="zoom-in">
+
+                <img src="biriyani.webp"
+                     alt="Chicken Biryani">
+
+                <div class="stars">
+
+                    ★★★★★
+
+                </div>
+
+                <h3>
+
+                    Chicken Dum Biryani
+
+                </h3>
+
+                <p>
+
+                    Served with raita and boiled egg.
+
+                </p>
+
+                <div class="price">
+
+                    ₹299
+
+                </div>
+
+                <button class="cart-btn"
+
+                    data-name="Chicken Dum Biryani"
+
+                    data-price="299"
+
+                    data-image="biriyani.webp">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Item 2 -->
+
+            <div class="menu-card main-course"
+                 data-aos="zoom-in"
+                 data-aos-delay="100">
+
+                <img src="grill-chicken.webp"
+                     alt="Grilled Chicken">
+
+                <div class="stars">
+
+                    ★★★★★
+
+                </div>
+
+                <h3>
+
+                    Grilled Chicken
+
+                </h3>
+
+                <p>
+
+                    Fresh grilled chicken with vegetables.
+
+                </p>
+
+                <div class="price">
+
+                    ₹349
+
+                </div>
+
+                <button class="cart-btn"
+
+                    data-name="Grilled Chicken"
+
+                    data-price="349"
+
+                    data-image="grill-chicken.webp">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Item 3 -->
+
+            <div class="menu-card salad"
+                 data-aos="zoom-in"
+                 data-aos-delay="200">
+
+                <img src="caesar-salad.webp"
+                     alt="Caesar Salad">
+
+                <div class="stars">
+
+                    ★★★★☆
+
+                </div>
+
+                <h3>
+
+                    Caesar Salad
+
+                </h3>
+
+                <p>
+
+                    Healthy and fresh vegetable salad.
+
+                </p>
+
+                <div class="price">
+
+                    ₹199
+
+                </div>
+
+                <button class="cart-btn"
+
+                    data-name="Caesar Salad"
+
+                    data-price="199"
+
+                    data-image="caesar-salad.webp">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Item 4 -->
+
+            <div class="menu-card drinks"
+                 data-aos="zoom-in"
+                 data-aos-delay="300">
+
+                <img src="juice.webp"
+                     alt="Fresh Juice">
+
+                <div class="stars">
+
+                    ★★★★★
+
+                </div>
+
+                <h3>
+
+                    Fresh Orange Juice
+
+                </h3>
+
+                <p>
+
+                    Freshly squeezed natural orange juice.
+
+                </p>
+
+                <div class="price">
+
+                    ₹149
+
+                </div>
+
+                <button class="cart-btn"
+
+                    data-name="Fresh Orange Juice"
+
+                    data-price="149"
+
+                    data-image="juice.webp">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Item 5 -->
+
+            <div class="menu-card dessert"
+                 data-aos="zoom-in">
+
+                <img src="lava-cake.webp"
+                     alt="Chocolate Cake">
+
+                <div class="stars">
+
+                    ★★★★★
+
+                </div>
+
+                <h3>
+
+                    Chocolate Lava Cake
+
+                </h3>
+
+                <p>
+
+                    Rich chocolate with molten center.
+
+                </p>
+
+                <div class="price">
+
+                    ₹179
+
+                </div>
+
+                <button class="cart-btn"
+
+                    data-name="Chocolate Lava Cake"
+
+                    data-price="179"
+
+                    data-image="lava-cake.webp">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Item 6 -->
+
+            <div class="menu-card dessert">
+
+                <img src="ice-cream.webp"
+                     alt="Ice Cream">
+
+                <div class="stars">
+
+                    ★★★★☆
+
+                </div>
+
+                <h3>
+
+                    Vanilla Ice Cream
+
+                </h3>
+
+                <p>
+
+                    Premium Vanilla Ice Cream Scoop.
+
+                </p>
+
+                <div class="price">
+
+                    ₹129
+
+                </div>
+
+                <button class="cart-btn"
+
+                    data-name="Vanilla Ice Cream"
+
+                    data-price="129"
+
+                    data-image="ice-cream.webp">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Item 7 -->
+
+            <div class="menu-card salad">
+
+                <img src="greek-salad.webp"
+                     alt="Greek Salad">
+
+                <div class="stars">
+
+                    ★★★★★
+
+                </div>
+
+                <h3>
+
+                    Greek Salad
+
+                </h3>
+
+                <p>
+
+                    Fresh olives, lettuce and cheese.
+
+                </p>
+
+                <div class="price">
+
+                    ₹229
+
+                </div>
+
+                <button class="cart-btn"
+
+                    data-name="Greek Salad"
+
+                    data-price="229"
+
+                    data-image="greek-salad.webp">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Item 8 -->
+
+            <div class="menu-card drinks">
+
+                <img src="coffee.webp"
+                     alt="Coffee">
+
+                <div class="stars">
+
+                    ★★★★★
+
+                </div>
+
+                <h3>
+
+                    Cappuccino Coffee
+
+                </h3>
+
+                <p>
+
+                    Freshly brewed Italian cappuccino coffee.
+
+                </p>
+
+                <div class="price">
+
+                    ₹169
+
+                </div>
+
+                <button class="cart-btn"
+
+                    data-name="Cappuccino Coffee"
+
+                    data-price="169"
+
+                    data-image="coffee.webp">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <!-- Item 9 -->
+
+<div class="menu-card main-course">
+
+    <img src="mutton-biryani.webp"
+         alt="Mutton Biryani">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Mutton Dum Biryani</h3>
+
+    <p>
+        Tender mutton cooked with aromatic basmati rice.
+    </p>
+
+    <div class="price">
+        ₹399
+    </div>
+
+    <button class="cart-btn"
+        data-name="Mutton Dum Biryani"
+        data-price="399"
+        data-image="mutton-biryani.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 10 -->
+
+<div class="menu-card main-course">
+
+    <img src="fish.webp"
+         alt="Fish Fry">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Fish Fry</h3>
+
+    <p>
+        Crispy fried fish served with lemon and salad.
+    </p>
+
+    <div class="price">
+        ₹299
+    </div>
+
+    <button class="cart-btn"
+        data-name="Fish Fry"
+        data-price="299"
+        data-image="fish.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 11 -->
+
+<div class="menu-card main-course">
+
+    <img src="paneer-butter-masala.webp"
+         alt="Paneer Butter Masala">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Paneer Butter Masala</h3>
+
+    <p>
+        Creamy paneer curry served with butter naan.
+    </p>
+
+    <div class="price">
+        ₹279
+    </div>
+
+    <button class="cart-btn"
+        data-name="Paneer Butter Masala"
+        data-price="279"
+        data-image="paneer-butter-masala.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 12 -->
+
+<div class="menu-card main-course">
+
+    <img src="veg-fried-rice.webp"
+         alt="Veg Fried Rice">
+
+    <div class="stars">
+        ★★★★☆
+    </div>
+
+    <h3>Veg Fried Rice</h3>
+
+    <p>
+        Wok tossed rice with fresh vegetables and sauces.
+    </p>
+
+    <div class="price">
+        ₹229
+    </div>
+
+    <button class="cart-btn"
+        data-name="Veg Fried Rice"
+        data-price="229"
+        data-image="veg-fried-rice.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 13 -->
+
+<div class="menu-card main-course">
+
+    <img src="hakka-noodles.webp"
+         alt="Hakka Noodles">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Chicken Noodles</h3>
+
+    <p>
+        Stir-fried noodles with vegetables and chicken.
+    </p>
+
+    <div class="price">
+        ₹249
+    </div>
+
+    <button class="cart-btn"
+        data-name="Chicken Noodles"
+        data-price="249"
+        data-image="hakka-noodles.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 14 -->
+
+<div class="menu-card main-course">
+
+    <img src="barbecue.webp"
+         alt="Pepper Chicken">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Barbecue Chicken</h3>
+
+    <p>
+        Smoky grilled chicken coated with pepper spices.
+    </p>
+
+    <div class="price">
+        ₹329
+    </div>
+
+    <button class="cart-btn"
+        data-name="Barbecue Chicken"
+        data-price="329"
+        data-image="barbecue.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 15 -->
+
+<div class="menu-card dessert">
+
+    <img src="cheesecake.webp"
+         alt="Cheese Cake">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Blueberry Cheesecake</h3>
+
+    <p>
+        Rich cheesecake topped with blueberry sauce.
+    </p>
+
+    <div class="price">
+        ₹199
+    </div>
+
+    <button class="cart-btn"
+        data-name="Blueberry Cheesecake"
+        data-price="199"
+        data-image="cheesecake.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 16 -->
+
+<div class="menu-card dessert">
+
+    <img src="brownie.webp"
+         alt="Brownie">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Chocolate Brownie</h3>
+
+    <p>
+        Warm chocolate brownie served with vanilla ice cream.
+    </p>
+
+    <div class="price">
+        ₹189
+    </div>
+
+    <button class="cart-btn"
+        data-name="Chocolate Brownie"
+        data-price="189"
+        data-image="brownie.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 17 -->
+
+<div class="menu-card drinks">
+
+    <img src="mojito.webp"
+         alt="Mojito">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Virgin Mojito</h3>
+
+    <p>
+        Refreshing mint, lime and sparkling soda mocktail.
+    </p>
+
+    <div class="price">
+        ₹159
+    </div>
+
+    <button class="cart-btn"
+        data-name="Virgin Mojito"
+        data-price="159"
+        data-image="mojito.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 18 -->
+
+<div class="menu-card drinks">
+
+    <img src="milkshake.webp"
+         alt="Milkshake">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Chocolate Milkshake</h3>
+
+    <p>
+        Thick chocolate milkshake topped with whipped cream.
+    </p>
+
+    <div class="price">
+        ₹179
+    </div>
+
+    <button class="cart-btn"
+        data-name="Chocolate Milkshake"
+        data-price="179"
+        data-image="milkshake.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 19 -->
+
+<div class="menu-card salad">
+
+    <img src="fruit-salad.webp"
+         alt="Fruit Salad">
+
+    <div class="stars">
+        ★★★★☆
+    </div>
+
+    <h3>Fresh Fruit Salad</h3>
+
+    <p>
+        Seasonal fruits served with honey and mint leaves.
+    </p>
+
+    <div class="price">
+        ₹169
+    </div>
+
+    <button class="cart-btn"
+        data-name="Fresh Fruit Salad"
+        data-price="169"
+        data-image="fruit-salad.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+<!-- Item 20 -->
+
+<div class="menu-card main-course">
+
+    <img src="pepperoni-pizza.webp"
+         alt="Pizza">
+
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <h3>Pepperoni Pizza</h3>
+
+    <p>
+        Baked pizza with mozzarella and pepperoni slices.
+    </p>
+
+    <div class="price">
+        ₹449
+    </div>
+
+    <button class="cart-btn"
+        data-name="Pepperoni Pizza"
+        data-price="449"
+        data-image="pepperoni-pizza.webp">
+
+        <i class="fa-solid fa-cart-plus"></i>
+        Add To Cart
+
+    </button>
+
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+FOOTER
+==========================================-->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- Footer Logo -->
+
+            <div class="footer-about"
+                 data-aos="fade-up">
+
+                <a href="index.html"
+                   class="footer-logo">
+
+                    <img src="Stackly-logo-Blue.webp"
+                         alt="Candore Restaurant Logo">
+
+                </a>
+
+                <p>
+
+                    Candore Restaurant & Dining offers a luxurious
+                    fine dining experience with delicious cuisine,
+                    premium ingredients, and exceptional hospitality
+                    in an elegant atmosphere.
+
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="404.html">
+
+                        <i class="fab fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="404.html">
+
+                        <i class="fab fa-instagram"></i>
+
+                    </a>
+
+                    <a href="404.html">
+
+                        <i class="fab fa-x-twitter"></i>
+
+                    </a>
+
+                    <a href="404.html">
+
+                        <i class="fab fa-youtube"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+
+            <div class="footer-links"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+                <ul>
+
+                    <li>
+
+                        <a href="index.html">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="about.html">
+
+                            About Us
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="menu.html">
+
+                            Menu
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="dining.html">
+
+                            Dining
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="services.html">
+
+                            Services
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="blog.html">
+
+                            Blog
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="contact.html">
+
+                            Contact
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="footer-contact"
+                 >
+
+                <h3>
+
+                    Contact Info
+
+                </h3>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    No. 25, Anna Salai,<br>
+                    Teynampet,<br>
+                    Chennai - 600018
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    +1 (855) 100 4444
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    info@stackly.com
+
+                </p>
+
+            </div>
+
+            <!-- Opening Hours -->
+
+            <div class="footer-hours"
+                 data-aos="fade-up"
+                 data-aos-delay="600">
+
+                <h3>
+
+                    Opening Hours
+
+                </h3>
+
+                <p>
+
+                    Monday - Thursday
+
+                </p>
+
+                <span>
+
+                    10:00 AM - 10:00 PM
+
+                </span>
+
+                <p>
+
+                    Friday - Sunday
+
+                </p>
+
+                <span>
+
+                    12:00 PM - 11:00 PM
+
+                </span>
+
+                <a href="reservation.html"
+                   class="footer-btn">
+
+                    Reserve Table
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Footer -->
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 <strong>Stackly Restaurant & Dining</strong>.
+                All Rights Reserved.
+
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="404.html">
+
+                    Privacy Policy
+
+                </a>
+
+                <a href="404.html">
+
+                    Terms & Conditions
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+
+</body>
+
+</html>

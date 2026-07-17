@@ -1,0 +1,1535 @@
+/*=========================================
+GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*=========================================
+RESET
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+    overflow-x:hidden;
+    position:relative;
+}
+
+/*=========================================
+BACKGROUND ANIMATION
+=========================================*/
+
+body::before,
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    z-index:-1;
+
+    animation:blobMove 12s linear infinite;
+
+}
+
+body::before{
+
+    width:320px;
+    height:320px;
+
+    background:#d4af37;
+
+    top:-120px;
+    left:-120px;
+
+}
+
+body::after{
+
+    width:280px;
+    height:280px;
+
+    background:#2563eb;
+
+    right:-100px;
+    bottom:-100px;
+
+}
+
+@keyframes blobMove{
+
+    0%{
+
+        transform:translateY(0) rotate(0);
+
+    }
+
+    50%{
+
+        transform:translateY(35px) rotate(180deg);
+
+    }
+
+    100%{
+
+        transform:translateY(0) rotate(360deg);
+
+    }
+
+}
+
+/*=========================================
+AUTH SECTION
+=========================================*/
+
+.auth-section{
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.auth-container{
+
+    width:100%;
+
+    max-width:1400px;
+
+    height:calc(100vh - 60px);
+
+    display:grid;
+
+    grid-template-columns:45% 55%;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 25px 70px rgba(0,0,0,.35);
+
+}
+
+/*=========================================
+LEFT SIDE
+=========================================*/
+
+.auth-image{
+
+    position:sticky;
+
+    top:0;
+
+    height:100%;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("login-bg.webp") center/cover no-repeat;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:#fff;
+
+    padding:60px;
+
+}
+
+/*=========================================
+LOGO
+=========================================*/
+
+.logo{
+
+    display:inline-block;
+
+    margin-bottom:40px;
+
+}
+
+.logo img{
+
+    width:180px;
+
+    transition:.5s;
+
+    filter:
+    brightness(0)
+    saturate(100%)
+    invert(78%)
+    sepia(33%)
+    saturate(750%)
+    hue-rotate(6deg)
+    brightness(98%)
+    contrast(90%);
+
+}
+
+.logo img:hover{
+
+    transform:scale(1.08) rotate(3deg);
+
+    filter:
+    brightness(0)
+    saturate(100%)
+    invert(78%)
+    sepia(33%)
+    saturate(750%)
+    hue-rotate(6deg)
+    brightness(110%)
+    contrast(100%)
+    drop-shadow(0 0 15px rgba(212,175,55,.8));
+
+}
+
+/*=========================================
+LEFT CONTENT
+=========================================*/
+
+.auth-image h1{
+
+    font-size:48px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    animation:fadeDown .8s ease;
+
+}
+
+.auth-image p{
+
+    max-width:450px;
+
+    line-height:30px;
+
+    color:#eee;
+
+    margin-bottom:40px;
+
+    animation:fadeUp .8s ease;
+
+}
+
+/*=========================================
+HOME BUTTON
+=========================================*/
+
+.home-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:16px 35px;
+
+    background:#d4af37;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.home-btn:hover{
+
+    background:#fff;
+
+    color:#111;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(255,255,255,.18);
+
+}
+
+.home-btn i{
+
+    transition:.35s;
+
+}
+
+.home-btn:hover i{
+
+    transform:translateX(-6px);
+
+}
+
+/*=========================================
+RIGHT SIDE
+=========================================*/
+
+.auth-box{
+
+    background:#fff;
+
+    padding:60px;
+
+    overflow-y:auto;
+
+    animation:fadeUp .8s ease;
+
+}
+
+/*=========================================
+CUSTOM SCROLLBAR
+=========================================*/
+
+.auth-box::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.auth-box::-webkit-scrollbar-thumb{
+
+    background:#d4af37;
+
+    border-radius:20px;
+
+}
+
+.auth-box::-webkit-scrollbar-track{
+
+    background:#f5f5f5;
+
+}
+
+/*=========================================
+TABS
+=========================================*/
+
+.auth-tabs{
+
+    display:flex;
+
+    background:#f3f4f6;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    margin-bottom:40px;
+
+}
+
+.tab{
+
+    flex:1;
+
+    border:none;
+
+    background:none;
+
+    padding:16px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.tab:hover{
+
+    background:#ececec;
+
+}
+
+.tab.active{
+
+    background:linear-gradient(135deg,#d4af37,#b89042);
+
+    color:#fff;
+
+}
+
+/*=========================================
+FORM TITLE
+=========================================*/
+
+.form-box h2{
+
+    font-size:34px;
+
+    color:#222;
+
+    margin-bottom:35px;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+/*=========================================
+ANIMATION
+=========================================*/
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+INPUT BOX
+=========================================*/
+
+.input-box{
+
+    position:relative;
+
+    width:100%;
+
+    margin-bottom:22px;
+
+}
+
+/*=========================================
+INPUT & SELECT
+=========================================*/
+
+.input-box input,
+.input-box select{
+
+    width:100%;
+
+    height:58px;
+
+    background:#fafafa;
+
+    border:2px solid #e8e8e8;
+
+    border-radius:50px;
+
+    padding:0 55px;
+
+    outline:none;
+
+    font-size:15px;
+
+    color:#333;
+
+    transition:.35s;
+
+}
+
+.input-box input::placeholder{
+
+    color:#999;
+
+}
+
+.input-box input:focus,
+.input-box select:focus{
+
+    border-color:#d4af37;
+
+    background:#fff;
+
+    box-shadow:0 0 18px rgba(212,175,55,.18);
+
+}
+
+/*=========================================
+LEFT ICON
+=========================================*/
+
+.input-box>i:first-child{
+
+    position:absolute;
+
+    left:22px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    font-size:17px;
+
+    color:#888;
+
+    transition:.35s;
+
+}
+
+.input-box:focus-within>i:first-child{
+
+    color:#d4af37;
+
+}
+
+/*=========================================
+PASSWORD
+=========================================*/
+
+.password-box{
+
+    position:relative;
+
+}
+
+.toggle-password{
+
+    position:absolute;
+
+    right:22px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    color:#888;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.toggle-password:hover{
+
+    color:#d4af37;
+
+}
+
+/*=========================================
+CUSTOM ROLE DROPDOWN
+=========================================*/
+
+.role-dropdown{
+
+    position:relative;
+
+    width:100%;
+
+}
+
+.dropdown-btn{
+
+    width:100%;
+
+    height:58px;
+
+    border:2px solid #e8e8e8;
+
+    border-radius:50px;
+
+    background:#fafafa;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 22px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.dropdown-btn:hover{
+
+    border-color:#d4af37;
+
+    background:#fff;
+
+}
+
+.dropdown-btn.active{
+
+    border-color:#d4af37;
+
+    background:#fff;
+
+    box-shadow:0 0 18px rgba(212,175,55,.18);
+
+}
+
+/* Left */
+
+.dropdown-left{
+
+    display:flex;
+
+    align-items:center;
+
+    flex:1;
+
+}
+
+.left-icon{
+
+    width:22px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    color:#888;
+
+}
+
+.selected-role{
+
+    margin-left:15px;
+
+    font-size:15px;
+
+    color:#555;
+
+    font-weight:500;
+
+}
+
+/* Arrow */
+
+.arrow{
+
+    color:#888;
+
+    transition:.35s;
+
+}
+
+.dropdown-btn.active .arrow{
+
+    transform:rotate(180deg);
+
+}
+
+/* Menu */
+
+.dropdown-menu{
+
+    position:absolute;
+
+    top:68px;
+
+    left:0;
+
+    width:100%;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    box-shadow:0 18px 45px rgba(0,0,0,.12);
+
+    overflow:hidden;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(15px);
+
+    transition:.35s;
+
+    z-index:999;
+
+}
+
+.dropdown-menu.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+/* Items */
+
+.dropdown-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px 22px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.dropdown-item:not(:last-child){
+
+    border-bottom:1px solid #f3f3f3;
+
+}
+
+.dropdown-item i{
+
+    width:20px;
+
+    text-align:center;
+
+    color:#d4af37;
+
+}
+
+.dropdown-item span{
+
+    font-size:15px;
+
+    color:#555;
+
+    font-weight:500;
+
+}
+
+.dropdown-item:hover{
+
+    background:#d4af37;
+
+}
+
+.dropdown-item:hover i,
+.dropdown-item:hover span{
+
+    color:#fff;
+
+}
+
+/*=========================================
+REMEMBER ROW
+=========================================*/
+
+.input-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.input-row label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#555;
+
+    font-size:14px;
+
+}
+
+.input-row input{
+
+    accent-color:#d4af37;
+
+}
+
+.input-row a{
+
+    text-decoration:none;
+
+    color:#d4af37;
+
+    font-weight:600;
+
+}
+
+.input-row a:hover{
+
+    color:#111;
+
+}
+
+/*=========================================
+TERMS
+=========================================*/
+
+.terms{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+    margin-bottom:25px;
+
+    font-size:14px;
+
+    color:#555;
+
+    line-height:24px;
+
+}
+
+.terms input{
+
+    accent-color:#d4af37;
+
+    margin-top:4px;
+
+}
+
+.terms a{
+
+    color:#d4af37;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.terms a:hover{
+
+    text-decoration:underline;
+
+}
+
+/*=========================================
+BUTTON
+=========================================*/
+
+.auth-btn{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(135deg,#d4af37,#b89042);
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.auth-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 35px rgba(212,175,55,.35);
+
+}
+
+/*=========================================
+SWITCH LINK
+=========================================*/
+
+.switch{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+.switch a{
+
+    color:#d4af37;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+}
+
+.switch a:hover{
+
+    text-decoration:underline;
+
+}
+
+/*=========================================
+FORM ANIMATION
+=========================================*/
+
+.form-box{
+
+    animation:fadeForm .45s ease;
+
+}
+
+@keyframes fadeForm{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.auth-section{
+
+    padding:20px;
+
+}
+
+.auth-container{
+
+    grid-template-columns:1fr;
+
+    height:auto;
+
+    min-height:100vh;
+
+}
+
+.auth-image{
+
+    position:relative;
+
+    height:420px;
+
+    padding:50px 35px;
+
+}
+
+.logo img{
+
+    width:150px;
+
+}
+
+.auth-image h1{
+
+    font-size:36px;
+
+}
+
+.auth-image p{
+
+    max-width:100%;
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+.home-btn{
+
+    padding:15px 32px;
+
+}
+
+.auth-box{
+
+    height:auto;
+
+    overflow:visible;
+
+    padding:45px 35px;
+
+}
+
+.form-box h2{
+
+    font-size:30px;
+
+}
+
+.input-box input{
+
+    height:56px;
+
+}
+
+.dropdown-btn{
+
+    height:56px;
+
+}
+
+.auth-btn{
+
+    height:56px;
+
+}
+
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.auth-section{
+
+    padding:15px;
+
+}
+
+.auth-container{
+
+    border-radius:18px;
+
+}
+
+.auth-image{
+
+    height:auto;
+
+    padding:45px 25px;
+
+}
+
+.logo{
+
+    margin-bottom:25px;
+
+}
+
+.logo img{
+
+    width:130px;
+
+}
+
+.auth-image h1{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+.auth-image p{
+
+    font-size:14px;
+
+    line-height:26px;
+
+    margin-bottom:30px;
+
+}
+
+.home-btn{
+
+    width:100%;
+
+    justify-content:center;
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+.auth-box{
+
+    padding:30px 20px;
+
+}
+
+.auth-tabs{
+
+    margin-bottom:25px;
+
+}
+
+.tab{
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+.form-box h2{
+
+    font-size:26px;
+
+    margin-bottom:25px;
+
+}
+
+.input-box{
+
+    margin-bottom:18px;
+
+}
+
+.input-box input{
+
+    height:54px;
+
+    font-size:14px;
+
+    padding-left:48px;
+
+    padding-right:48px;
+
+}
+
+.input-box>i:first-child{
+
+    left:18px;
+
+    font-size:16px;
+
+}
+
+.toggle-password{
+
+    right:18px;
+
+    font-size:16px;
+
+}
+
+.dropdown-btn{
+
+    height:54px;
+
+    padding:0 18px;
+
+}
+
+.left-icon{
+
+    font-size:16px;
+
+}
+
+.selected-role{
+
+    margin-left:12px;
+
+    font-size:14px;
+
+}
+
+.arrow{
+
+    font-size:15px;
+
+}
+
+.dropdown-menu{
+
+    top:62px;
+
+    border-radius:14px;
+
+}
+
+.dropdown-item{
+
+    padding:15px 18px;
+
+}
+
+.dropdown-item span{
+
+    font-size:14px;
+
+}
+
+.input-row{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+}
+
+.terms{
+
+    font-size:13px;
+
+    line-height:22px;
+
+}
+
+.auth-btn{
+
+    height:54px;
+
+    font-size:15px;
+
+}
+
+.switch{
+
+    font-size:14px;
+
+}
+
+}
+
+/*=========================================
+SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+.auth-section{
+
+    padding:10px;
+
+}
+
+.auth-container{
+
+    border-radius:15px;
+
+}
+
+.auth-image{
+
+    padding:35px 18px;
+
+}
+
+.logo img{
+
+    width:115px;
+
+}
+
+.auth-image h1{
+
+    font-size:24px;
+
+}
+
+.auth-image p{
+
+    font-size:13px;
+
+    line-height:24px;
+
+}
+
+.home-btn{
+
+    padding:13px;
+
+    font-size:14px;
+
+}
+
+.auth-box{
+
+    padding:25px 16px;
+
+}
+
+.tab{
+
+    padding:12px;
+
+    font-size:14px;
+
+}
+
+.form-box h2{
+
+    font-size:22px;
+
+}
+
+.input-box input{
+
+    height:50px;
+
+    font-size:13px;
+
+    padding-left:44px;
+
+    padding-right:44px;
+
+}
+
+.input-box>i:first-child{
+
+    left:16px;
+
+    font-size:15px;
+
+}
+
+.toggle-password{
+
+    right:16px;
+
+    font-size:15px;
+
+}
+
+.dropdown-btn{
+
+    height:50px;
+
+    padding:0 16px;
+
+    border-radius:40px;
+
+}
+
+.left-icon{
+
+    width:18px;
+
+    font-size:15px;
+
+}
+
+.selected-role{
+
+    margin-left:10px;
+
+    font-size:13px;
+
+}
+
+.arrow{
+
+    font-size:14px;
+
+}
+
+.dropdown-menu{
+
+    top:58px;
+
+}
+
+.dropdown-item{
+
+    padding:14px 16px;
+
+    gap:12px;
+
+}
+
+.dropdown-item i{
+
+    font-size:15px;
+
+}
+
+.dropdown-item span{
+
+    font-size:13px;
+
+}
+
+.auth-btn{
+
+    height:50px;
+
+    font-size:14px;
+
+}
+
+.switch{
+
+    font-size:13px;
+
+}
+
+}
+
+/*=========================================
+SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1f1f1;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#d4af37;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#b89042;
+
+}
+
+/*=========================================
+SELECTION
+=========================================*/
+
+::selection{
+
+    background:#d4af37;
+
+    color:#fff;
+
+}
+
+/*=========================================
+REMOVE TAP HIGHLIGHT
+=========================================*/
+
+button,
+a,
+input{
+
+    -webkit-tap-highlight-color:transparent;
+
+}
+
+/*=========================================
+SMOOTH TRANSITIONS
+=========================================*/
+
+button,
+input,
+a,
+.dropdown-btn,
+.dropdown-item,
+.auth-btn{
+
+    transition:all .35s ease;
+
+}

@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Candore Restaurant</title>
+
+<link rel="stylesheet"
+href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!--=========================================
+SIDEBAR
+==========================================-->
+
+<aside class="sidebar" id="sidebar">
+
+<div class="logo">
+
+<a href="admin.html">
+
+<img src="Stackly-logo-Blue.webp"
+alt="Logo">
+
+</a>
+
+</div>
+
+<!--=========================================
+SIDEBAR CLOSE BUTTON
+==========================================-->
+
+<button
+class="close-sidebar"
+id="closeSidebar">
+
+    <i class="fa-solid fa-xmark"></i>
+
+</button>
+
+<ul class="menu">
+
+<li>
+
+<a href="admin.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="admin-menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reservations.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<span>Reservations</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="orders.html">
+
+<i class="fa-solid fa-bowl-food"></i>
+
+<span>Orders</span>
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="admin-customer.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Customers</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="chef.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<span>Chefs</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!--=========================================
+MAIN
+==========================================-->
+
+<div class="main">
+
+<!--=========================================
+TOPBAR
+==========================================-->
+
+<header class="topbar">
+
+<div class="left-top">
+
+<button id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<h2>
+
+Restaurant Admin Dashboard
+
+</h2>
+
+</div>
+
+<div class="right-top">
+
+<i class="fa-solid fa-envelope"></i>
+
+<span id="adminEmail">
+
+admin@gmail.com
+
+</span>
+
+</div>
+
+</header>
+
+<!--=========================================
+CUSTOMER MANAGEMENT SECTION
+==========================================-->
+
+<section class="customer-management">
+
+
+<!-- PAGE HEADER -->
+
+<div class="customer-header">
+
+
+<div>
+
+<h1>
+Customer Management
+</h1>
+
+
+<p>
+Manage customer profiles, orders history and customer activities.
+</p>
+
+
+</div>
+
+
+
+<a href="404-admin.html" class="add-customer-btn">
+
+<i class="fa-solid fa-user-plus"></i>
+
+Add Customer
+
+</a>
+
+
+</div>
+
+<!--=========================================
+CUSTOMER TABLE
+==========================================-->
+
+
+<div class="customer-table-card">
+
+
+
+<div class="customer-title">
+
+<h2>
+Customer List
+</h2>
+
+
+</div>
+
+
+
+<div class="customer-table-scroll">
+
+
+
+<table class="customer-table">
+
+
+<thead>
+
+
+<tr>
+
+
+<th>
+Customer
+</th>
+
+
+<th>
+Contact
+</th>
+
+
+<th>
+Email
+</th>
+
+
+<th>
+Orders
+</th>
+
+
+<th>
+Spent
+</th>
+
+
+<th>
+Status
+</th>
+
+
+<th>
+Action
+</th>
+
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+<tbody>
+
+
+
+<tr>
+
+
+<td>
+
+
+<div class="customer-profile">
+
+
+<i class="fa-solid fa-user"></i>
+
+
+<span>
+Arun Kumar
+</span>
+
+
+</div>
+
+
+</td>
+
+
+
+<td>
+9876543210
+</td>
+
+
+<td>
+arun@gmail.com
+</td>
+
+
+<td>
+25 Orders
+</td>
+
+
+<td>
+₹12500
+</td>
+
+
+
+<td>
+
+<span class="customer-active">
+Active
+</span>
+
+</td>
+
+
+
+<td>
+
+
+<button class="customer-view">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+
+
+<button class="customer-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+
+</td>
+
+
+
+</tr>
+
+<tr>
+
+
+<td>
+
+
+<div class="customer-profile">
+
+
+<i class="fa-solid fa-user"></i>
+
+
+<span>
+Priya
+</span>
+
+
+</div>
+
+
+</td>
+
+
+
+<td>
+8765432109
+</td>
+
+
+<td>
+priya@gmail.com
+</td>
+
+
+<td>
+18 Orders
+</td>
+
+
+<td>
+₹8500
+</td>
+
+
+
+<td>
+
+<span class="customer-active">
+Active
+</span>
+
+</td>
+
+
+
+<td>
+
+
+<button class="customer-view">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+
+
+<button class="customer-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+
+</td>
+
+</tr>
+
+<tr>
+
+
+<td>
+
+
+<div class="customer-profile">
+
+
+<i class="fa-solid fa-user"></i>
+
+
+<span>
+Rahul
+</span>
+
+
+</div>
+
+
+</td>
+
+
+
+<td>
+9988776655
+</td>
+
+
+<td>
+rahul@gmail.com
+</td>
+
+
+<td>
+10 Orders
+</td>
+
+
+<td>
+₹4200
+</td>
+
+
+
+<td>
+
+<span class="customer-blocked">
+Blocked
+</span>
+
+</td>
+
+
+
+<td>
+
+
+<button class="customer-view">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+
+
+<button class="customer-delete">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+
+</div>
+
+<!--=========================================
+TOP CUSTOMERS
+==========================================-->
+
+
+<div class="top-customer-section">
+
+
+<h2>
+Top Customers
+</h2>
+
+
+
+<div class="top-customer-grid">
+
+
+<div class="top-customer-card">
+
+
+<img src="client1.webp">
+
+
+<h3>
+Arun Kumar
+</h3>
+
+
+<p>
+25 Orders Completed
+</p>
+
+
+<span>
+₹12,500 Spent
+</span>
+
+
+</div>
+
+<div class="top-customer-card">
+
+
+<img src="client3.webp">
+
+
+<h3>
+Priya
+</h3>
+
+
+<p>
+18 Orders Completed
+</p>
+
+
+<span>
+₹8,500 Spent
+</span>
+
+
+</div>
+
+<div class="top-customer-card">
+
+
+<img src="client2.webp">
+
+
+<h3>
+Rahul
+</h3>
+
+
+<p>
+10 Orders Completed
+</p>
+
+
+<span>
+₹4,200 Spent
+</span>
+
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+</div>
+<script src="admin.js"></script>
+
+</body>
+</html>
